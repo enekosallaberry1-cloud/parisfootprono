@@ -5507,8 +5507,8 @@
     "predicted_side": "away",
     "pick_label": "Double chance : AC Milan ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "0-1"
   },
   "RCD Espanyol de Barcelona__Getafe CF__2026-11-30T20:00:00Z": {
     "competition": "Liga",
@@ -5518,8 +5518,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : RCD Espanyol de Barcelona ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "0-0"
   },
   "Coventry City FC__Ipswich Town FC__2026-12-01T20:00:00Z": {
     "competition": "Premier League",
@@ -5660,6 +5660,28 @@
     "kickoff": "2026-12-05T12:30:00Z",
     "predicted_side": "away",
     "pick_label": "Double chance : Liverpool FC ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "Real Racing Club de Santander__RC Deportivo La Coruña__2026-12-05T13:00:00Z": {
+    "competition": "Liga",
+    "homeTeam": "Real Racing Club de Santander",
+    "awayTeam": "RC Deportivo La Coruña",
+    "kickoff": "2026-12-05T13:00:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : Real Racing Club de Santander ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "AC Monza__Como 1907__2026-12-05T14:00:00Z": {
+    "competition": "Serie A",
+    "homeTeam": "AC Monza",
+    "awayTeam": "Como 1907",
+    "kickoff": "2026-12-05T14:00:00Z",
+    "predicted_side": "away",
+    "pick_label": "Double chance : Como 1907 ou nul",
     "confidence": "Élevée",
     "status": "pending",
     "final_score": null
