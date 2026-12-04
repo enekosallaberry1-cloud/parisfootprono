@@ -5606,8 +5606,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : Tottenham Hotspur FC ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "1-1"
   },
   "FC Bayern München__SC Paderborn 07__2026-12-04T19:30:00Z": {
     "competition": "Bundesliga",
@@ -5826,6 +5826,28 @@
     "predicted_side": "home",
     "pick_label": "Double chance : SS Lazio ou nul",
     "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "Nottingham Forest FC__Brighton & Hove Albion FC__2026-12-05T17:30:00Z": {
+    "competition": "Premier League",
+    "homeTeam": "Nottingham Forest FC",
+    "awayTeam": "Brighton & Hove Albion FC",
+    "kickoff": "2026-12-05T17:30:00Z",
+    "predicted_side": "away",
+    "pick_label": "Double chance : Brighton & Hove Albion FC ou nul",
+    "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
+  },
+  "Villarreal CF__Real Sociedad de Fútbol__2026-12-05T17:30:00Z": {
+    "competition": "Liga",
+    "homeTeam": "Villarreal CF",
+    "awayTeam": "Real Sociedad de Fútbol",
+    "kickoff": "2026-12-05T17:30:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : Villarreal CF ou nul",
+    "confidence": "Moyenne",
     "status": "pending",
     "final_score": null
   }
