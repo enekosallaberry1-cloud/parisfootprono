@@ -5795,5 +5795,38 @@
     "confidence": "Moyenne",
     "status": "pending",
     "final_score": null
+  },
+  "Genoa CFC__Torino FC__2026-12-06T11:30:00Z": {
+    "competition": "Serie A",
+    "homeTeam": "Genoa CFC",
+    "awayTeam": "Torino FC",
+    "kickoff": "2026-12-06T11:30:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : Genoa CFC ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "CA Osasuna__Elche CF__2026-12-06T13:00:00Z": {
+    "competition": "Liga",
+    "homeTeam": "CA Osasuna",
+    "awayTeam": "Elche CF",
+    "kickoff": "2026-12-06T13:00:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : CA Osasuna ou nul",
+    "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
+  },
+  "SS Lazio__Atalanta BC__2026-12-06T14:00:00Z": {
+    "competition": "Serie A",
+    "homeTeam": "SS Lazio",
+    "awayTeam": "Atalanta BC",
+    "kickoff": "2026-12-06T14:00:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : SS Lazio ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
   }
 }
