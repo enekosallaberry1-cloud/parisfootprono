@@ -1,150 +1,10 @@
 {
-  "generated_at": "2026-12-05T20:19:16.720768+00:00",
-  "date_from": "2026-12-02",
-  "date_to": "2026-12-26",
-  "count": 172,
+  "generated_at": "2026-12-06T06:50:14.572648+00:00",
+  "date_from": "2026-12-03",
+  "date_to": "2026-12-27",
+  "count": 165,
   "deep_analysis_count": 20,
   "matches": [
-    {
-      "competition": "Liga",
-      "utcDate": "2026-12-02T18:00:00Z",
-      "status": "FINISHED",
-      "matchday": 23,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Real Sociedad de Fútbol",
-      "homeCrest": "https://crests.football-data.org/92.png",
-      "awayTeam": "Real Madrid CF",
-      "awayCrest": "https://crests.football-data.org/86.png",
-      "homeScore": 0,
-      "awayScore": 4,
-      "analysis": null
-    },
-    {
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "FINISHED",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Liverpool FC",
-      "homeCrest": "https://crests.football-data.org/64.png",
-      "awayTeam": "Sunderland AFC",
-      "awayCrest": "https://crests.football-data.org/71.png",
-      "homeScore": 2,
-      "awayScore": 1,
-      "analysis": null
-    },
-    {
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "FINISHED",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Hull City AFC",
-      "homeCrest": "https://crests.football-data.org/322.png",
-      "awayTeam": "Nottingham Forest FC",
-      "awayCrest": "https://crests.football-data.org/351.png",
-      "homeScore": 1,
-      "awayScore": 1,
-      "analysis": null
-    },
-    {
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "FINISHED",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Chelsea FC",
-      "homeCrest": "https://crests.football-data.org/61.png",
-      "awayTeam": "Crystal Palace FC",
-      "awayCrest": "https://crests.football-data.org/354.png",
-      "homeScore": 2,
-      "awayScore": 1,
-      "analysis": null
-    },
-    {
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "FINISHED",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Manchester City FC",
-      "homeCrest": "https://crests.football-data.org/65.png",
-      "awayTeam": "Leeds United FC",
-      "awayCrest": "https://crests.football-data.org/341.png",
-      "homeScore": 2,
-      "awayScore": 0,
-      "analysis": null
-    },
-    {
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "FINISHED",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Aston Villa FC",
-      "homeCrest": "https://crests.football-data.org/58.png",
-      "awayTeam": "Everton FC",
-      "awayCrest": "https://crests.football-data.org/62.png",
-      "homeScore": 2,
-      "awayScore": 1,
-      "analysis": null
-    },
-    {
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "FINISHED",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Brentford FC",
-      "homeCrest": "https://crests.football-data.org/402.png",
-      "awayTeam": "Arsenal FC",
-      "awayCrest": "https://crests.football-data.org/57.png",
-      "homeScore": 1,
-      "awayScore": 1,
-      "analysis": null
-    },
-    {
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "FINISHED",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Newcastle United FC",
-      "homeCrest": "https://crests.football-data.org/67.png",
-      "awayTeam": "Manchester United FC",
-      "awayCrest": "https://crests.football-data.org/66.png",
-      "homeScore": 2,
-      "awayScore": 1,
-      "analysis": null
-    },
-    {
-      "competition": "Premier League",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "FINISHED",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "AFC Bournemouth",
-      "homeCrest": "https://crests.football-data.org/bournemouth.png",
-      "awayTeam": "Brighton & Hove Albion FC",
-      "awayCrest": "https://crests.football-data.org/397.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "analysis": null
-    },
-    {
-      "competition": "Liga",
-      "utcDate": "2026-12-02T20:30:00Z",
-      "status": "FINISHED",
-      "matchday": 23,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "FC Barcelona",
-      "homeCrest": "https://crests.football-data.org/81.png",
-      "awayTeam": "Club Atlético de Madrid",
-      "awayCrest": "https://crests.football-data.org/78.png",
-      "homeScore": 2,
-      "awayScore": 1,
-      "analysis": null
-    },
     {
       "competition": "Premier League",
       "utcDate": "2026-12-03T20:00:00Z",
@@ -470,7 +330,7 @@
     {
       "competition": "Serie A",
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "homeTeam": "SSC Napoli",
@@ -484,21 +344,21 @@
     {
       "competition": "Ligue 1",
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
       "homeTeam": "AS Monaco FC",
       "homeCrest": "https://crests.football-data.org/548.png",
       "awayTeam": "Angers SCO",
       "awayCrest": "https://crests.football-data.org/532.png",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 1,
       "analysis": null
     },
     {
       "competition": "Ligue 1",
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
       "homeTeam": "Racing Club de Lens",
@@ -512,7 +372,7 @@
     {
       "competition": "Ligue 1",
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
       "homeTeam": "RC Strasbourg Alsace",
@@ -520,13 +380,13 @@
       "awayTeam": "FC Lorient",
       "awayCrest": "https://crests.football-data.org/525.png",
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 2,
       "analysis": null
     },
     {
       "competition": "Ligue 1",
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
       "homeTeam": "Paris FC",
@@ -540,194 +400,30 @@
     {
       "competition": "Premier League",
       "utcDate": "2026-12-05T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "homeTeam": "Brentford FC",
       "homeCrest": "https://crests.football-data.org/402.png",
       "awayTeam": "Manchester City FC",
       "awayCrest": "https://crests.football-data.org/65.png",
-      "homeScore": null,
-      "awayScore": null,
-      "analysis": {
-        "home_form": {
-          "points": 8.0,
-          "goals_for": 10.0,
-          "goals_against": 5.0,
-          "goals_for_avg": 2.0,
-          "goals_against_avg": 1.0,
-          "matches_counted": 10,
-          "results": [
-            "V",
-            "D",
-            "V",
-            "V",
-            "N"
-          ],
-          "last_match_date": "2026-12-02T20:15:00Z",
-          "last_match_away_win": false,
-          "style_tag": "Équipe dominante, efficace et solide"
-        },
-        "away_form": {
-          "points": 7.5,
-          "goals_for": 10.0,
-          "goals_against": 8.0,
-          "goals_for_avg": 2.0,
-          "goals_against_avg": 1.6,
-          "matches_counted": 10,
-          "results": [
-            "D",
-            "N",
-            "N",
-            "N",
-            "V"
-          ],
-          "last_match_date": "2026-12-02T19:30:00Z",
-          "last_match_away_win": false,
-          "style_tag": "Matchs ouverts, beaucoup de buts des deux côtés"
-        },
-        "head_to_head": {
-          "total_matches": 5,
-          "home_wins": 0,
-          "away_wins": 0,
-          "draws": 0
-        },
-        "poisson": {
-          "home_win_pct": 45.7,
-          "draw_pct": 23.7,
-          "away_win_pct": 30.5,
-          "over_2_5_pct": 58.6,
-          "btts_pct": 60.4,
-          "lambda_home": 1.7,
-          "lambda_away": 1.34
-        },
-        "suggested_pick": "Double chance : Brentford FC ou nul",
-        "confidence": "Moyenne",
-        "predicted_side": "home",
-        "score_diff": 4.0,
-        "rest_days_home": 2,
-        "rest_days_away": 3,
-        "fatigue_home": "enchaînement serré",
-        "fatigue_away": "enchaînement serré",
-        "letdown_home": false,
-        "letdown_away": false,
-        "home_venue_record": {
-          "matches_played": 7,
-          "unbeaten_count": 6,
-          "unbeaten_rate": 0.86,
-          "current_unbeaten_streak": 3,
-          "avg_goals_for": 2.14,
-          "avg_goals_against": 0.57
-        },
-        "away_venue_record": {
-          "matches_played": 8,
-          "unbeaten_count": 6,
-          "unbeaten_rate": 0.75,
-          "current_unbeaten_streak": 1,
-          "avg_goals_for": 2.12,
-          "avg_goals_against": 1.25
-        },
-        "surprise_risk": true,
-        "true_home_advantage": "home",
-        "stakes_home": "Zone Europe / Europa League (6e place actuelle)",
-        "stakes_away": "Course à la Ligue des Champions (2e place actuelle)"
-      }
+      "homeScore": 1,
+      "awayScore": 1,
+      "analysis": null
     },
     {
       "competition": "Liga",
       "utcDate": "2026-12-05T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "homeTeam": "FC Barcelona",
       "homeCrest": "https://crests.football-data.org/81.png",
       "awayTeam": "RC Celta de Vigo",
       "awayCrest": "https://crests.football-data.org/558.png",
-      "homeScore": null,
-      "awayScore": null,
-      "analysis": {
-        "home_form": {
-          "points": 12.0,
-          "goals_for": 16.5,
-          "goals_against": 7.5,
-          "goals_for_avg": 3.3,
-          "goals_against_avg": 1.5,
-          "matches_counted": 10,
-          "results": [
-            "V",
-            "V",
-            "V",
-            "V",
-            "V"
-          ],
-          "last_match_date": "2026-12-02T20:30:00Z",
-          "last_match_away_win": false,
-          "style_tag": "Matchs ouverts, beaucoup de buts des deux côtés"
-        },
-        "away_form": {
-          "points": 5.5,
-          "goals_for": 5.5,
-          "goals_against": 5.0,
-          "goals_for_avg": 1.1,
-          "goals_against_avg": 1.0,
-          "matches_counted": 10,
-          "results": [
-            "N",
-            "D",
-            "N",
-            "D",
-            "D"
-          ],
-          "last_match_date": "2026-11-29T17:30:00Z",
-          "last_match_away_win": false,
-          "style_tag": "Profil équilibré"
-        },
-        "head_to_head": {
-          "total_matches": 5,
-          "home_wins": 0,
-          "away_wins": 0,
-          "draws": 0
-        },
-        "poisson": {
-          "home_win_pct": 73.9,
-          "draw_pct": 16.5,
-          "away_win_pct": 9.6,
-          "over_2_5_pct": 59.1,
-          "btts_pct": 46.2,
-          "lambda_home": 2.35,
-          "lambda_away": 0.72
-        },
-        "suggested_pick": "Double chance : FC Barcelona ou nul",
-        "confidence": "Élevée",
-        "predicted_side": "home",
-        "score_diff": 10.5,
-        "rest_days_home": 2,
-        "rest_days_away": 6,
-        "fatigue_home": "enchaînement serré",
-        "fatigue_away": null,
-        "letdown_home": false,
-        "letdown_away": false,
-        "home_venue_record": {
-          "matches_played": 10,
-          "unbeaten_count": 9,
-          "unbeaten_rate": 0.9,
-          "current_unbeaten_streak": 4,
-          "avg_goals_for": 3.7,
-          "avg_goals_against": 1.1
-        },
-        "away_venue_record": {
-          "matches_played": 6,
-          "unbeaten_count": 4,
-          "unbeaten_rate": 0.67,
-          "current_unbeaten_streak": 0,
-          "avg_goals_for": 0.33,
-          "avg_goals_against": 1.0
-        },
-        "surprise_risk": true,
-        "true_home_advantage": "home",
-        "stakes_home": "Course à la Ligue des Champions (1e place actuelle)",
-        "stakes_away": "Milieu de tableau, enjeu limité (15e place actuelle)"
-      }
+      "homeScore": 4,
+      "awayScore": 1,
+      "analysis": null
     },
     {
       "competition": "Serie A",
@@ -1302,7 +998,7 @@
         "surprise_risk": false,
         "true_home_advantage": "home",
         "stakes_home": "Lutte pour le maintien (16e place actuelle)",
-        "stakes_away": "Milieu de tableau, enjeu limité (7e place actuelle)"
+        "stakes_away": "Milieu de tableau, enjeu limité (8e place actuelle)"
       }
     },
     {
@@ -1589,8 +1285,8 @@
         },
         "surprise_risk": false,
         "true_home_advantage": "home",
-        "stakes_home": "Milieu de tableau, enjeu limité (11e place actuelle)",
-        "stakes_away": "Zone Europe / Europa League (5e place actuelle)"
+        "stakes_home": "Milieu de tableau, enjeu limité (12e place actuelle)",
+        "stakes_away": "Zone Europe / Europa League (6e place actuelle)"
       }
     },
     {
@@ -2165,8 +1861,8 @@
         },
         "surprise_risk": true,
         "true_home_advantage": "home",
-        "stakes_home": "Course à la Ligue des Champions (4e place actuelle)",
-        "stakes_away": "Zone Europe / Europa League (6e place actuelle)"
+        "stakes_home": "Zone Europe / Europa League (5e place actuelle)",
+        "stakes_away": "Milieu de tableau, enjeu limité (7e place actuelle)"
       }
     },
     {
@@ -2469,7 +2165,89 @@
       "awayCrest": "https://crests.football-data.org/84.png",
       "homeScore": null,
       "awayScore": null,
-      "analysis": null
+      "analysis": {
+        "home_form": {
+          "points": 7.5,
+          "goals_for": 7.5,
+          "goals_against": 8.0,
+          "goals_for_avg": 1.5,
+          "goals_against_avg": 1.6,
+          "matches_counted": 10,
+          "results": [
+            "V",
+            "D",
+            "N",
+            "N",
+            "V"
+          ],
+          "last_match_date": "2026-11-29T20:00:00Z",
+          "last_match_away_win": true,
+          "style_tag": "Profil équilibré"
+        },
+        "away_form": {
+          "points": 1.5,
+          "goals_for": 5.5,
+          "goals_against": 10.5,
+          "goals_for_avg": 1.1,
+          "goals_against_avg": 2.1,
+          "matches_counted": 10,
+          "results": [
+            "N",
+            "D",
+            "D",
+            "D",
+            "D"
+          ],
+          "last_match_date": "2026-11-28T15:15:00Z",
+          "last_match_away_win": false,
+          "style_tag": "Défense friable, susceptible d'encaisser"
+        },
+        "head_to_head": {
+          "total_matches": 5,
+          "home_wins": 0,
+          "away_wins": 0,
+          "draws": 0
+        },
+        "poisson": {
+          "home_win_pct": 52.2,
+          "draw_pct": 27.1,
+          "away_win_pct": 20.7,
+          "over_2_5_pct": 38.0,
+          "btts_pct": 41.3,
+          "lambda_home": 1.42,
+          "lambda_away": 0.78
+        },
+        "suggested_pick": "Double chance : Sevilla FC ou nul",
+        "confidence": "Élevée",
+        "predicted_side": "home",
+        "score_diff": 10.1,
+        "rest_days_home": 8,
+        "rest_days_away": 9,
+        "fatigue_home": "fraîche",
+        "fatigue_away": "fraîche",
+        "letdown_home": true,
+        "letdown_away": false,
+        "home_venue_record": {
+          "matches_played": 7,
+          "unbeaten_count": 5,
+          "unbeaten_rate": 0.71,
+          "current_unbeaten_streak": 3,
+          "avg_goals_for": 1.14,
+          "avg_goals_against": 1.14
+        },
+        "away_venue_record": {
+          "matches_played": 7,
+          "unbeaten_count": 2,
+          "unbeaten_rate": 0.29,
+          "current_unbeaten_streak": 0,
+          "avg_goals_for": 0.43,
+          "avg_goals_against": 1.71
+        },
+        "surprise_risk": true,
+        "true_home_advantage": "home",
+        "stakes_home": "Zone Europe / Europa League (5e place actuelle)",
+        "stakes_away": "Lutte pour le maintien (20e place actuelle)"
+      }
     },
     {
       "competition": "Ligue des Champions",
@@ -2483,7 +2261,89 @@
       "awayCrest": "https://crests.football-data.org/10233.png",
       "homeScore": null,
       "awayScore": null,
-      "analysis": null
+      "analysis": {
+        "home_form": {
+          "points": 8.0,
+          "goals_for": 7.5,
+          "goals_against": 8.5,
+          "goals_for_avg": 1.5,
+          "goals_against_avg": 1.7,
+          "matches_counted": 10,
+          "results": [
+            "V",
+            "D",
+            "V",
+            "V",
+            "V"
+          ],
+          "last_match_date": "2026-12-05T17:30:00Z",
+          "last_match_away_win": false,
+          "style_tag": "Profil équilibré"
+        },
+        "away_form": {
+          "points": 3.0,
+          "goals_for": 5.0,
+          "goals_against": 14.0,
+          "goals_for_avg": 1.0,
+          "goals_against_avg": 2.8,
+          "matches_counted": 5,
+          "results": [
+            "D",
+            "V",
+            "D",
+            "D",
+            "D"
+          ],
+          "last_match_date": "2026-11-25T17:45:00Z",
+          "last_match_away_win": false,
+          "style_tag": "Défense friable, susceptible d'encaisser"
+        },
+        "head_to_head": {
+          "total_matches": 0,
+          "home_wins": 0,
+          "away_wins": 0,
+          "draws": 0
+        },
+        "poisson": {
+          "home_win_pct": 72.7,
+          "draw_pct": 15.2,
+          "away_win_pct": 12.2,
+          "over_2_5_pct": 74.1,
+          "btts_pct": 62.1,
+          "lambda_home": 2.78,
+          "lambda_away": 1.08
+        },
+        "suggested_pick": "Double chance : Villarreal CF ou nul",
+        "confidence": "Élevée",
+        "predicted_side": "home",
+        "score_diff": 9.1,
+        "rest_days_home": 3,
+        "rest_days_away": 13,
+        "fatigue_home": "enchaînement serré",
+        "fatigue_away": "fraîche",
+        "letdown_home": false,
+        "letdown_away": false,
+        "home_venue_record": {
+          "matches_played": 9,
+          "unbeaten_count": 5,
+          "unbeaten_rate": 0.56,
+          "current_unbeaten_streak": 2,
+          "avg_goals_for": 1.56,
+          "avg_goals_against": 1.67
+        },
+        "away_venue_record": {
+          "matches_played": 2,
+          "unbeaten_count": 0,
+          "unbeaten_rate": 0.0,
+          "current_unbeaten_streak": 0,
+          "avg_goals_for": 0.5,
+          "avg_goals_against": 4.0
+        },
+        "surprise_risk": true,
+        "true_home_advantage": "home",
+        "stakes_home": "Milieu de tableau, enjeu limité (24e place actuelle)",
+        "stakes_away": "Milieu de tableau, enjeu limité (33e place actuelle)"
+      }
     },
     {
       "competition": "Ligue des Champions",
@@ -4049,6 +3909,48 @@
       "homeCrest": "https://crests.football-data.org/67.png",
       "awayTeam": "Manchester City FC",
       "awayCrest": "https://crests.football-data.org/65.png",
+      "homeScore": null,
+      "awayScore": null,
+      "analysis": null
+    },
+    {
+      "competition": "Premier League",
+      "utcDate": "2026-12-27T14:00:00Z",
+      "status": "TIMED",
+      "matchday": 17,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Coventry City FC",
+      "homeCrest": "https://crests.football-data.org/1076.png",
+      "awayTeam": "Chelsea FC",
+      "awayCrest": "https://crests.football-data.org/61.png",
+      "homeScore": null,
+      "awayScore": null,
+      "analysis": null
+    },
+    {
+      "competition": "Premier League",
+      "utcDate": "2026-12-27T16:30:00Z",
+      "status": "TIMED",
+      "matchday": 17,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Manchester United FC",
+      "homeCrest": "https://crests.football-data.org/66.png",
+      "awayTeam": "Nottingham Forest FC",
+      "awayCrest": "https://crests.football-data.org/351.png",
+      "homeScore": null,
+      "awayScore": null,
+      "analysis": null
+    },
+    {
+      "competition": "Premier League",
+      "utcDate": "2026-12-27T19:00:00Z",
+      "status": "TIMED",
+      "matchday": 17,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Crystal Palace FC",
+      "homeCrest": "https://crests.football-data.org/354.png",
+      "awayTeam": "Arsenal FC",
+      "awayCrest": "https://crests.football-data.org/57.png",
       "homeScore": null,
       "awayScore": null,
       "analysis": null
