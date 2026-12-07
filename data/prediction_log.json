@@ -5969,8 +5969,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : AC Milan ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "1-0"
   },
   "Venezia FC__US Sassuolo Calcio__2026-12-07T17:30:00Z": {
     "competition": "Serie A",
@@ -6123,6 +6123,28 @@
     "predicted_side": "away",
     "pick_label": "Double chance : Real Madrid CF ou nul",
     "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
+  },
+  "Real Betis Balompié__Como 1907__2026-12-09T17:45:00Z": {
+    "competition": "Ligue des Champions",
+    "homeTeam": "Real Betis Balompié",
+    "awayTeam": "Como 1907",
+    "kickoff": "2026-12-09T17:45:00Z",
+    "predicted_side": "away",
+    "pick_label": "Double chance : Como 1907 ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "PSV__Club Atlético de Madrid__2026-12-09T20:00:00Z": {
+    "competition": "Ligue des Champions",
+    "homeTeam": "PSV",
+    "awayTeam": "Club Atlético de Madrid",
+    "kickoff": "2026-12-09T20:00:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : PSV ou nul",
+    "confidence": "Élevée",
     "status": "pending",
     "final_score": null
   }
