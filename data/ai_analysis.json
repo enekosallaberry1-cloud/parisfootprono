@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-11-30T20:35:41.460112+00:00",
+  "generated_at": "2026-12-07T21:06:14.418478+00:00",
   "analyses": {
-    "US Lecce__Atalanta BC__2026-11-30T17:30:00Z": {
-      "pick": "Double chance Atalanta BC ou nul",
+    "Venezia FC__US Sassuolo Calcio__2026-12-07T17:30:00Z": {
+      "pick": "Double chance Venezia ou Nul",
       "confidence": "Moyenne",
-      "analysis": "Lecce traverse une période très difficile (3 points en 10 matchs, 4 défaites sur 5) avec une défense critique (2,1 buts encaissés par match à domicile). Atalanta, malgré 2 matchs sans victoire à l'extérieur, maintient une meilleure dynamique globale (4,5 points en 10 matchs) et une série invincibilité de 2 matchs. Le modèle Poisson donne 47 % à Atalanta et 62 % pour plus de 2,5 buts. Lecce marque peu (1 but/match) et encaisse beaucoup, ce qui favorise un scénario ouvert où Atalanta devrait profiter."
+      "analysis": "Venezia bénéficie de l'avantage du terrain à domicile avec 3 matchs d'invincibilité (43% d'invincibilité à domicile sur 10). Bien que défenses friables des deux côtés (1.8 buts encaissés en moyenne pour Venezia), le modèle Poisson indique 44.9% pour une victoire Venezia. Sassuolo, en déplacement, affiche un profil très faible (17% d'invincibilité à l'extérieur, 2.6 buts encaissés en moyenne). Le match offre 55.2% de probabilité de plus de 2,5 buts, suggérant un rencontre ouverte. Double chance Venezia/Nul capitalise sur l'avantage du terrain réel et évite le favoritisme de Sassuolo."
     },
-    "Cagliari Calcio__AC Milan__2026-12-04T19:45:00Z": {
-      "pick": "Double chance AC Milan ou nul",
-      "confidence": "Élevée",
-      "analysis": "Milan affiche une domination nette : 10,5 points en 10 matchs, 4 victoires sur 5 derniers matchs, invincibilité totale à l'extérieur (6 matchs sans défaite). Cagliari, au milieu du tableau (6,5 points), reste fragile malgré un profil équilibré. Le modèle donne 46,4 % à Milan et 29,5 % au nul. Milan marque 2,4 buts/match et n'encaisse que 1,3 à l'extérieur. Cagliari lutte à domicile (0,9 but/match marqué, 1,6 encaissé). La double chance Milan/nul s'impose nettement."
-    },
-    "RCD Espanyol de Barcelona__Getafe CF__2026-11-30T20:00:00Z": {
-      "pick": "Double chance RCD Espanyol de Barcelona ou nul",
-      "confidence": "Élevée",
-      "analysis": "Espanyol domine largement avec 63,7 % de probabilité de victoire selon Poisson. Getafe, en lutte pour le maintien (4,5 points), affiche un bilan catastrophique à l'extérieur : 0 invincibilité sur 6 matchs, 2,33 buts encaissés par match et 0 but marqué en moyenne. Espanyol à domicile (6 points, 3 invincibilités sur 6) reste solide. Le défi sera la possible fatigue d'Espanyol après sa victoire à l'extérieur, mais l'écart de niveau reste trop marqué. Double chance Espanyol/nul très sûre."
-    },
-    "Coventry City FC__Ipswich Town FC__2026-12-01T20:00:00Z": {
-      "pick": "Double chance Coventry City FC ou nul",
+    "ACF Fiorentina__Cagliari Calcio__2026-12-07T19:45:00Z": {
+      "pick": "Double chance Cagliari ou Nul",
       "confidence": "Moyenne",
-      "analysis": "Deux équipes en enchaînement très serré (3 jours de repos seulement), affaiblissant potentiellement leur qualité. Coventry affiche 47,8 % de victoire probable et occupe la 16e place (6 points), tandis qu'Ipswich est 15e (4,5 points). Le modèle Poisson indique 72,3 % pour plus de 2,5 buts et 71 % pour BTTS, signalant un match ouvert probable. Coventry bénéficie de l'avantage du terrain et d'une invincibilité actuelle de 2 matchs. Double chance Coventry/nul offre un bon compromis face à l'incertitude de la fatigue."
+      "analysis": "Match très équilibré : le modèle indique 36.6% pour Fiorentina, 39.6% pour Cagliari. Fiorentina domine à domicile (50% d'invincibilité, 1.17 buts marqués en moyenne) mais encaisse 2.17 buts en moyenne. Cagliari, en déplacement, défend mieux (43% d'invincibilité, 1.86 buts encaissés) et reste compétitif. Avec 59.9% de probabilité de plus de 2,5 buts et 62% de BTTS, le match s'annonce ouvert. La double chance Cagliari/Nul offre une couverture équilibrée face à un favori statistique léger et incertain."
     },
-    "Real Sociedad de Fútbol__Real Madrid CF__2026-12-02T18:00:00Z": {
-      "pick": "Double chance Real Madrid CF ou nul",
+    "Sevilla FC__Málaga CF__2026-12-07T20:00:00Z": {
+      "pick": "Double chance Sevilla ou Nul",
       "confidence": "Élevée",
-      "analysis": "Madrid surclasse nettement Sociedad : 13,5 points en 10 matchs vs 9 pour Sociedad, 4 victoires sur 5 derniers matchs, invincibilité à l'extérieur de 7 matchs (5 d'affilée actuellement) et 3,1 buts/match marqués. Sociedad, malgré un bon bilan à domicile (71 % invincibilité), encaisse 2,1 buts/match. Le modèle Poisson donne 50,8 % à Madrid et 64,6 % pour plus de 2,5 buts. Les deux équipes sont en enchaînement serré, mais la supériorité de Madrid à l'extérieur est probante. Double chance Madrid/nul s'impose."
+      "analysis": "Sevilla domine nettement : 52.2% de probabilité de victoire, 71% d'invincibilité à domicile avec 3 matchs sans défaite. Défense solide (1.14 buts encaissés en moyenne à domicile). Málaga en déplacement est catastrophique : 29% d'invincibilité, 1.71 buts encaissés en moyenne, en lutte pour le maintien. Malgré un possible effet de relâchement après victoire extérieure de Sevilla, le modèle indique seulement 20.7% pour Málaga. Double chance Sevilla/Nul offre une sécurité maximale avec probabilités très favorables."
     },
-    "Liverpool FC__Sunderland AFC__2026-12-02T19:30:00Z": {
-      "pick": "Double chance Liverpool FC ou nul",
+    "Villarreal CF__Sabah FK__2026-12-08T17:45:00Z": {
+      "pick": "Double chance Villarreal ou Nul",
       "confidence": "Élevée",
-      "analysis": "Liverpool domine complètement : 11 points en 10 matchs, 3 victoires sur 5, 75 % invincibilité à domicile (6/8), 2,7 buts/match marqués et seulement 1,3 encaissés. Sunderland lutte pour le maintien (3 points, 18e place) avec un bilan catastrophique à l'extérieur (0,33 invincibilité, 2,17 buts encaissés par match). Le modèle donne 56,8 % à Liverpool. Malgré l'enchaînement serré (3 jours de repos), l'écart de niveau est trop marqué. Double chance Liverpool/nul largement conseillée."
+      "analysis": "Villarreal surclasse largement : 72.7% de probabilité de victoire, 56% d'invincibilité à domicile, 1.56 buts marqués en moyenne. Malgré un enchaînement serré (3 jours de repos), l'équipe affiche 4 victoires sur 5 récentes. Sabah en déplacement est faible : 0% d'invincibilité à l'extérieur, 4 buts encaissés en moyenne, avec seulement 1 victoire sur 5. Probabilité 74.1% de plus de 2,5 buts. Double chance Villarreal/Nul supprime le risque de surprise mineure tout en capitalisant sur la domination manifeste."
     },
-    "Hull City AFC__Nottingham Forest FC__2026-12-02T19:30:00Z": {
-      "pick": "Double chance Hull City AFC ou nul",
-      "confidence": "Élevée",
-      "analysis": "Hull excelle à domicile : 100 % invincibilité sur 6 matchs (6/6), 1,5 buts/match marqués, 0,83 encaissés. Nottingham affiche un bilan mitigé, sans invincibilité à l'extérieur sur la série actuelle (0,5 rate à l'extérieur, 1,83 buts encaissés par match). Le modèle Poisson donne 55 % à Hull. Bien qu'Hull subisse un enchaînement serré (3 jours de repos) et un possible relâchement après sa défaite précédente, sa forteresse à domicile reste solide. Double chance Hull/nul offre une protection appropriée."
-    },
-    "Chelsea FC__Crystal Palace FC__2026-12-02T19:30:00Z": {
-      "pick": "Double chance Chelsea FC ou nul",
-      "confidence": "Élevée",
-      "analysis": "Chelsea surpasse largement Palace : 5 points vs 3,5, défense de Chelsea meilleure à domicile (1,8 buts encaissés vs 2,4 pour Palace), invincibilité à domicile de 67 % (4/6). Palace est en crise : 20e place (lutte pour le maintien), 0,33 invincibilité à l'extérieur (2/6), 2,33 buts encaissés par match. Le modèle donne 57,9 % à Chelsea et 72,2 % pour plus de 2,5 buts. Malgré les deux équipes en enchaînement serré, la domination de Chelsea à domicile est claire. Double chance Chelsea/nul s'impose."
-    },
-    "Manchester City FC__Leeds United FC__2026-12-02T19:30:00Z": {
-      "pick": "Double chance Manchester City FC ou nul",
+    "Viking FK__Feyenoord Rotterdam__2026-12-08T17:45:00Z": {
+      "pick": "Double chance Viking ou Nul",
       "confidence": "Moyenne",
-      "analysis": "City et Leeds montrent un équilibre trompeur : City 2e place, Leeds 7e, mais City en enchaînement serré (3 jours de repos) avec un bilan mitigé (6 points, 1 victoire sur 5). Leeds affiche 8 points et 3 victoires sur 5 avec meilleure défense à l'extérieur (0,8 buts/match). Le modèle donne 43,4 % à City et 59,6 % pour plus de 2,5 buts. Cette atypique faiblesse relative de City à domicile (combinée à la fatigue) rend le match plus ouvert que prévu. Double chance City/nul reste prudente face aux enjeux de Ligue des Champions de City."
+      "analysis": "Match très équilibré et offensif : 48.7% pour Viking, 33.2% pour Feyenoord, probabilité exceptionnelle de 87.1% pour plus de 2,5 buts et 83.4% de BTTS. Viking bénéficie du terrain à domicile (100% d'invincibilité sur 2 matchs, 3.5 buts marqués) et de 12 jours de repos. Feyenoord enchaîne serré (3 jours) et affiche un profil défensif friable. Les deux équipes ont des défenses perméables. Double chance Viking/Nul protège contre la supériorité théorique du visiteur tout en acceptant un match spectaculaire."
     },
-    "Aston Villa FC__Everton FC__2026-12-02T20:15:00Z": {
-      "pick": "Double chance Aston Villa FC ou nul",
+    "FC Barcelona__Manchester City FC__2026-12-08T20:00:00Z": {
+      "pick": "Double chance Barcelona ou Nul",
       "confidence": "Élevée",
-      "analysis": "Aston Villa surpasse clairement Everton : 8 points vs 6,5, 75 % invincibilité à domicile (6/8), 1,9 buts/match marqués vs 1,0 pour Everton à l'extérieur. Everton, avec repos réduit (3 jours), affiche une série peu convaincante à l'extérieur (0,67 invincibilité, 1,5 buts encaissés par match). Le modèle Poisson donne 57,7 % à Villa. Villa maintient une invincibilité de 6 matchs à domicile. Double chance Villa/nul s'impose nettement."
+      "analysis": "Barcelone en forme exceptionnelle : 5 victoires de suite, 58.4% de probabilité de victoire, 90% d'invincibilité à domicile, 3.9 buts marqués en moyenne. Manchester City plus pragmatique : 65.5% de points récents mais surtout des nuls (3 sur 5), 23.2% de probabilité de victoire en déplacement. Les deux équipes enchaînent serré (3 jours) mais Barcelone à domicile reste dominante. 78.4% de probabilité de plus de 2,5 buts. Double chance Barcelone/Nul maximise la probabilité face à un favori écrasant."
     },
-    "Brentford FC__Arsenal FC__2026-12-02T20:15:00Z": {
-      "pick": "Double chance Arsenal FC ou nul",
+    "Aston Villa FC__Paris Saint-Germain FC__2026-12-08T20:00:00Z": {
+      "pick": "Double chance Paris Saint-Germain ou Nul",
+      "confidence": "Élevée",
+      "analysis": "PSG en réelle supériorité : 50.4% de probabilité de victoire, invincibilité parfaite en déplacement (10/10 matchs), 3 buts marqués en moyenne, 0.8 buts encaissés. Aston Villa : 28.5% de probabilité, profil équilibré (80% d'invincibilité à domicile mais 1.7 buts encaissés). PSG affiche une domination écrasante malgré un repos réduit (4 jours), un possible effet de relâchement et un enchaînement serré pour Villa. 70.6% de probabilité de plus de 2,5 buts. Double chance PSG/Nul offre une couverture optimale pour le favori réel."
+    },
+    "FC Bayern München__SK Slavia Praha__2026-12-08T20:00:00Z": {
+      "pick": "Double chance Bayern ou Nul",
+      "confidence": "Élevée",
+      "analysis": "Bayern écrase statistiquement : 76% de probabilité de victoire, 100% d'invincibilité à domicile (8/8), 3.62 buts marqués, seulement 0.88 encaissés en moyenne. Slavia en déplacement est en crise : 1 point sur 5, 50% d'invincibilité (1/2), 2 buts encaissés. Bayern affiche une suprématie offensivo-défensive majeure. Malgré un repos réduit (4 jours), la qualité est sans équivalent. 72.2% de probabilité de plus de 2,5 buts. Double chance Bayern/Nul capitalise sur une domination quasi-garantie."
+    },
+    "SSC Napoli__Club Brugge KV__2026-12-08T20:00:00Z": {
+      "pick": "Double chance Club Brugge ou Nul",
       "confidence": "Moyenne",
-      "analysis": "Arsenal, leader (11 points, 5 victoires consécutives à l'extérieur), domine le bilan global malgré Brentford solide à domicile (83 % invincibilité). Arsenal affiche 89 % invincibilité à l'extérieur (8/9) et n'encaisse que 0,89 buts/match. Brentford, en enchaînement plus facile (4 jours de repos) et affichant un possible relâchement après défaite précédente, reste inférieur à l'extérieur (5,5 points vs 11 pour Arsenal). Le modèle donne 53,7 % à Brentford, mais surévalue légèrement l'effet domicile face à la supériorité d'Arsenal. Double chance Arsenal/nul offre un meilleur rapport qualité-prix."
+      "analysis": "Match incertain malgré Napoli à domicile : 33.2% pour Napoli, 46% pour Brugge. Napoli enchaîne serré (3 jours), profil équilibré, 67% d'invincibilité à domicile mais 1.7 buts encaissés. Brugge frais (13 jours), en excellente forme offensive (2.2 buts marqués sur 5 matchs), 100% d'invincibilité en déplacement (2/2) bien qu'échantillon limité. 74.5% de probabilité de plus de 2,5 buts et 73.1% de BTTS. Double chance Brugge/Nul protège contre la supériorité théorique du terrain napolitain."
     },
-    "Newcastle United FC__Manchester United FC__2026-12-02T20:15:00Z": {
-      "pick": "Double chance Newcastle United FC ou nul",
+    "AS Roma__Sporting Clube de Portugal__2026-12-08T20:00:00Z": {
+      "pick": "Double chance Roma ou Nul",
+      "confidence": "Élevée",
+      "analysis": "Roma affiche une forme dominante : 49.1% de probabilité de victoire, 89% d'invincibilité à domicile, 3.11 buts marqués en moyenne. Sporting compétitif mais en déplacement : 28.8% de probabilité, 88% d'invincibilité (excellent) mais 1.44 buts marqués seulement. Roma enchaîne serré (4 jours), Sporting aussi (3 jours). L'avantage du terrain réel de Roma domine. 65.4% de probabilité de plus de 2,5 buts. Double chance Roma/Nul consolide la position du favori réel sur son terrain."
+    },
+    "Manchester United FC__RB Leipzig__2026-12-08T20:00:00Z": {
+      "pick": "Double chance Manchester United ou Nul",
       "confidence": "Moyenne",
-      "analysis": "Newcastle, à domicile, affiche 52,2 % de victoire probable selon Poisson et occupe la 12e place (6 points). Manchester United lutte pour le maintien (19e place, 3 points), avec une défense critique : 2,8 buts encaissés par match à l'extérieur et seulement 0,78 but marqué. Newcastle à domicile reste solide (67 % invincibilité, 1,33 buts/match marqués). Le modèle indique 55,7 % pour plus de 2,5 buts. Malgré un possible relâchement de Newcastle après défaite précédente, l'avantage du terrain face à une United défensive reste décisif. Double chance Newcastle/nul."
+      "analysis": "Match très ouvert : 52.9% pour United, 28.1% pour Leipzig. United à domicile profite de 67% d'invincibilité mais encaisse 2 buts en moyenne. Leipzig en déplacement est meilleure offensivement (2.6 buts marqués) que défensivement (2.2 encaissés). Les deux équipes enchaînent serré (3 jours). Probabilité 80.2% de plus de 2,5 buts et 76.7% de BTTS : match spectaculaire anticipé. Double chance United/Nul capitalise sur l'avantage du terrain réel et l'enchaînement défavorable pour le visiteur."
     },
-    "AFC Bournemouth__Brighton & Hove Albion FC__2026-12-02T20:15:00Z": {
-      "pick": "Double chance AFC Bournemouth ou nul",
+    "PAE AEK__Galatasaray SK__2026-12-08T20:00:00Z": {
+      "pick": "Double chance Galatasaray ou Nul",
       "confidence": "Moyenne",
-      "analysis": "Match équilibré entre deux équipes de haut niveau : Bournemouth 5e place (10 points, 5 victoires consécutives) vs Brighton 3e place (9,5 points). Bournemouth affiche 83 % invincibilité à domicile (5/6, 1,8 buts/match marqués), mais subit un possible relâchement après 5 victoires consécutives. Brighton domine à l'extérieur (0,5 invincibilité malgré la supériorité globale) mais n'encaisse que 1,33 buts/match. Le modèle donne 40,9 % à Bournemouth et 49,8 % pour plus de 2,5 buts. L'avantage du terrain de Bournemouth couplé à sa série chaude justifie la double chance Bournemouth/nul."
+      "analysis": "Probabilités parfaitement égales : 39.6% pour chaque équipe et 20.7% de nul. AEK à domicile mais fragilisé (3 points sur 5, défense très friable 2.4 buts encaissés). Galatasaray en déplacement en meilleure forme (9 points sur 5), 50% d'invincibilité en déplacement (1/2). Les deux ont repos optimal (14 jours). Probabilité 76.2% de plus de 2,5 buts et 74.8% de BTTS : match ouvert garanti. Double chance Galatasaray/Nul offre la couverture optimale d'un véritable équilibre statistique."
     },
-    "FC Barcelona__Club Atlético de Madrid__2026-12-02T20:30:00Z": {
-      "pick": "Double chance FC Barcelona ou nul",
-      "confidence": "Élevée",
-      "analysis": "Barcelona surclasse Madrid : 12 points (5 victoires consécutives, 3,5 buts/match) vs 11 points, 89 % invincibilité à domicile (8/9) avec 3,89 buts/match marqués. Madrid affiche 80 % invincibilité à l'extérieur (8/10, 7 d'affilée actuellement) mais encaisse 1,0 but/match seulement. Le modèle Poisson donne 58,2 % à Barcelona et 75,4 % pour plus de 2,5 buts. Les deux équipes sont en enchaînement serré et affichent un possible relâchement après victoires marquantes. Barcelona à domicile reste la forteresse decisive. Double chance Barcelona/nul s'impose nettement."
-    },
-    "Tottenham Hotspur FC__Fulham FC__2026-12-03T20:00:00Z": {
-      "pick": "Double chance Tottenham Hotspur FC ou nul",
+    "Real Betis Balompié__Como 1907__2026-12-09T17:45:00Z": {
+      "pick": "Double chance Como ou Nul",
       "confidence": "Moyenne",
-      "analysis": "Tottenham affiche 43,5 % de victoire probable, avec 9 points (4 victoires sur 10) et 67 % invincibilité à domicile (4/6). Fulham, 17e place (5,5 points), reste vulnérable à l'extérieur malgré une série invincibilité de 3 matchs. Tottenham bénéficie d'une défense solide à domicile (1,0 but encaissé par match, 1,5 marqués). Le modèle indique seulement 32,3 % pour plus de 2,5 buts, suggérant un match fermé. Tottenham subit un possible relâchement après victoire, mais reste favori. Double chance Tottenham/nul offre protection appropriée face aux enjeux limités des deux équipes."
+      "analysis": "Como en supériorité malgré le déplacement : 42.3% de probabilité contre 35.3% pour Betis. Como affiche forme exceptionnelle (12 points sur 10 matchs, 2.5 buts marqués, 0.7 encaissés), 60% d'invincibilité en déplacement. Betis à domicile enchaîne serré (2 jours), fatigué après victoire extérieure (effet de relâchement signalé). 67% de probabilité de plus de 2,5 buts. Double chance Como/Nul capitalise sur la forme dominante du visiteur et le désavantage du terrain napolitain."
     },
-    "FC Bayern München__SC Paderborn 07__2026-12-04T19:30:00Z": {
-      "pick": "Double chance FC Bayern München ou nul",
+    "ŠK Slovan Bratislava__FK Shakhtar Donetsk__2026-12-09T17:45:00Z": {
+      "pick": "Double chance Shakhtar ou Nul",
       "confidence": "Élevée",
-      "analysis": "Bayern écrase complètement Paderborn : 81,9 % de victoire probable selon Poisson, 100 % invincibilité à domicile (7/7), 4,0 buts/match marqués vs 1,0 encaissé. Paderborn, en milieu de tableau (6 points), affiche un faible bilan à l'extérieur (0,6 invincibilité, 1,8 buts encaissés par match, 0,4 marqué). Les deux équipes bénéficient d'un repos adéquat (6 jours), éliminant la fatigue comme facteur. Le modèle donne 69,6 % pour plus de 2,5 buts. Cette domination de Bayern est écrasante. Double chance Bayern/nul s'impose nettement."
+      "analysis": "Shakhtar très supérieur : 62.1% de probabilité de victoire contre 12.2% pour Bratislava. Bratislava en crise : 0 points sur 5, 0.2 buts marqués, 3.8 encaissés en moyenne, 0% d'invincibilité à domicile (0/2). Shakhtar en excellente forme (4 points sur 5, profil équilibré, repos optimal 13 jours). Seul 32.3% de probabilité de plus de 2,5 buts, suggérant un match contrôlé. Double chance Shakhtar/Nul protège contre surprise tout en acceptant un contrôle probable du visiteur dominant."
     },
-    "Bologna FC 1909__AS Roma__2026-12-04T19:45:00Z": {
-      "pick": "Double chance AS Roma ou nul",
-      "confidence": "Élevée",
-      "analysis": "Roma affiche une supériorité nette : 11,5 points vs 9 pour Bologna, 56,6 % de victoire probable selon Poisson. Roma ne subit aucune défaite à l'extérieur sur 9 matchs (89 % invincibilité), marquant 2,67 buts/match et n'encaissant que 1,33. Bologna à domicile reste solide (67 % invincibilité) mais marque peu (1,5 but/match). Roma, malgré un repos réduit (5 jours), demeure dominante. Le modèle indique 64,7 % pour plus de 2,5 buts. Double chance Roma/nul s'impose largement."
-    },
-    "Toulouse FC__Paris Saint-Germain FC__2026-12-04T19:45:00Z": {
-      "pick": "Double chance Paris Saint-Germain FC ou nul",
-      "confidence": "Élevée",
-      "analysis": "PSG écrase Toulouse : 56,9 % de victoire probable, leader (14 points vs 8), 100 % invincibilité à l'extérieur (9/9) avec 3,11 buts/match marqués et 1,22 encaissés. Toulouse à domicile (8 points, 67 % invincibilité) reste compatible mais marque peu (1,7 buts/match). PSG affiche une dynamique irrésistible. Le modèle donne 69,4 % pour plus de 2,5 buts. Double chance PSG/nul s'impose nettement, l'équipe parisienne étant largement supérieure malgré un repos réduit (6 jours)."
-    },
-    "Deportivo Alavés__RCD Espanyol de Barcelona__2026-12-04T20:00:00Z": {
-      "pick": "Double chance Deportivo Alavés ou nul",
+    "Rayo Vallecano de Madrid__Athletic Club__2026-12-09T19:00:00Z": {
+      "pick": "Double chance Rayo ou Nul",
       "confidence": "Moyenne",
-      "analysis": "Match équilibré : Alavés 47,1 % de victoire probable, 4,5 points (9e place) vs Espanyol 6 points (12e place). Alavés à domicile affiche 71 % invincibilité (5/7) avec 2,0 buts/match marqués vs 1,0 encaissé. Espanyol bénéficie d'un repos très long (14 jours) mais affiche une série invincibilité de 2 matchs à l'extérieur (57 %) avec 1,14 buts/match. Le modèle indique 47,4 % pour plus de 2,5 buts. Les deux équipes sont en profils équilibrés. Malgré les deux équipes affichant possible relâchement après victoires, Alavés à domicile reste léger favori. Double chance Alavés/nul offre équilibre approprié."
+      "analysis": "Match équilibré : 42.6% pour Rayo, 32.5% pour Athletic. Rayo à domicile profite de 71% d'invincibilité (1.57 buts marqués, 1.29 encaissés). Athletic en déplacement solide : 67% d'invincibilité (1.33 buts marqués, 1.5 encaissés) mais enchaîne serré (3 jours). Rayo repose (4 jours). 54.1% de probabilité de plus de 2,5 buts. Double chance Rayo/Nul capitalise sur l'avantage du terrain réel et le repos supérieur face à un adversaire de niveau similaire."
     },
-    "Chelsea FC__Liverpool FC__2026-12-05T12:30:00Z": {
-      "pick": "Double chance Liverpool FC ou nul",
+    "Arsenal FC__Real Madrid CF__2026-12-09T20:00:00Z": {
+      "pick": "Double chance Real Madrid ou Nul",
       "confidence": "Élevée",
-      "analysis": "Liverpool surpasse nettement Chelsea : 11 points (3 victoires sur 5) vs 5 points, 48,4 % de victoire probable pour Liverpool. Chelsea à domicile montre une défense friable (1,8 buts/match encaissés, 67 % invincibilité). Liverpool à l'extérieur affiche 89 % invincibilité (8/9), 2,44 buts/match marqués, 1,22 encaissés. Le modèle indique 76,1 % pour plus de 2,5 buts et 74 % pour BTTS, signalant un match ouvert. Les deux équipes bénéficient d'un repos adéquat (6-7 jours). Double chance Liverpool/nul s'impose largement face à la supériorité du leader en déplacement."
+      "analysis": "Probabilités serrées mais Real Madrid léger favori : 40.1% pour Arsenal, 36.2% pour Madrid. Arsenal à domicile invincible (100%, 8/8) mais performance récente terne (5 nuls sur 5 récents, seulement 1.5 buts marqués). Real Madrid en déplacement excellent (80% d'invincibilité, 2.8 buts marqués, 0.9 encaissés), leader réel de la compétition. Les deux enchaînent serré (3 jours). 60.1% de probabilité de plus de 2,5 buts. Double chance Madrid/Nul protège contre l'illusion de l'invincibilité d'Arsenal domicile face à un adversaire réellement supérieur."
+    },
+    "Borussia Dortmund__FC Internazionale Milano__2026-12-09T20:00:00Z": {
+      "pick": "Double chance Dortmund ou Nul",
+      "confidence": "Moyenne",
+      "analysis": "Match équilibré : 43.6% pour Dortmund, 34.4% pour Inter. Dortmund à domicile défensif (88% d'invincibilité, 1.89 buts marqués, 1 encaissé) avec possible effet de relâchement après victoire extérieure. Inter en déplacement compétitif (78% d'invincibilité, 2.33 buts marqués, 1.78 encaissés) mais repos réduit (3 jours). Enchaînement serré pour Dortmund (3 jours). 68.9% de probabilité de plus de 2,5 buts. Double chance Dortmund/Nul capitalise sur l'avantage réel du terrain."
+    },
+    "PSV__Club Atlético de Madrid__2026-12-09T20:00:00Z": {
+      "pick": "Double chance PSV ou Nul",
+      "confidence": "Élevée",
+      "analysis": "PSV domine : 54.8% de probabilité de victoire contre 23.9% pour Atlético. PSV à domicile en forme exceptionnelle (89% d'invincibilité, 3 buts marqués en moyenne, 0.89 encaissés) avec possible effet de relâchement après victoire extérieure. Atlético en déplacement : profil équilibré (70% d'invincibilité, 1.9 buts marqués, 1.5 encaissés) mais enchaînement serré (3 jours). PSV repos réduit (4 jours). 64.9% de probabilité de plus de 2,5 buts. Double chance PSV/Nul consolide l'avantage du terrain réel de PSV dominant."
+    },
+    "Liverpool FC__FC Porto__2026-12-09T20:00:00Z": {
+      "pick": "Double chance Liverpool ou Nul",
+      "confidence": "Moyenne",
+      "analysis": "Match incertain : 30.8% pour Liverpool malgré le terrain, 45.3% pour Porto. Liverpool à domicile profite de 78% d'invincibilité (1.78 buts marqués, 1.22 encaissés) mais dernière match nul. Porto en déplacement excellent : invincibilité parfaite (100%, 8/9), 2.11 buts marqués, 0.89 encaissés, 4 matchs de série. Les deux repos réduit (4 jours). 57.7% de probabilité de plus de 2,5 buts. Double chance Liverpool/Nul protège contre la supériorité réelle du visiteur sur le papier."
+    },
+    "Racing Club de Lens__FK Bodø/Glimt__2026-12-09T20:00:00Z": {
+      "pick": "Double chance Lens ou Nul",
+      "confidence": "Élevée",
+      "analysis": "Lens largement favori : 59.6% de probabilité de victoire contre 23.4% pour Bodø. Lens à domicile profite de terrain (44% d'invincibilité, 1.4 buts marqués, 2.4 encaissés) et repos réduit (4 jours). Bodø en déplacement en grande difficulté : 0% d'invincibilité (0/2), 1.5 buts marqués, 4.5 encaissés en moyenne, avec 15 jours de repos mais profil faible. 85.5% de probabilité exceptionnelle de plus de 2,5 buts. Double chance Lens/Nul capitalise solidement sur l'avantage réel du terrain."
     }
   }
 }
