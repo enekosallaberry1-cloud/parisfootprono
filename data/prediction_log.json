@@ -5980,8 +5980,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : Venezia FC ou nul",
     "confidence": "Moyenne",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "2-1"
   },
   "ACF Fiorentina__Cagliari Calcio__2026-12-07T19:45:00Z": {
     "competition": "Serie A",
@@ -5991,8 +5991,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : ACF Fiorentina ou nul",
     "confidence": "Moyenne",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "3-1"
   },
   "Sevilla FC__Málaga CF__2026-12-07T20:00:00Z": {
     "competition": "Liga",
@@ -6002,8 +6002,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : Sevilla FC ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "6-1"
   },
   "Villarreal CF__Sabah FK__2026-12-08T17:45:00Z": {
     "competition": "Ligue des Champions",
@@ -6144,6 +6144,17 @@
     "kickoff": "2026-12-09T20:00:00Z",
     "predicted_side": "home",
     "pick_label": "Double chance : PSV ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "Hamburger SV__FC Schalke 04__2026-12-11T19:30:00Z": {
+    "competition": "Bundesliga",
+    "homeTeam": "Hamburger SV",
+    "awayTeam": "FC Schalke 04",
+    "kickoff": "2026-12-11T19:30:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : Hamburger SV ou nul",
     "confidence": "Élevée",
     "status": "pending",
     "final_score": null
