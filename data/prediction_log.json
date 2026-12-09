@@ -6013,8 +6013,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : Villarreal CF ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "4-2"
   },
   "Viking FK__Feyenoord Rotterdam__2026-12-08T17:45:00Z": {
     "competition": "Ligue des Champions",
@@ -6024,8 +6024,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : Viking FK ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "3-2"
   },
   "FC Barcelona__Manchester City FC__2026-12-08T20:00:00Z": {
     "competition": "Ligue des Champions",
@@ -6035,8 +6035,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : FC Barcelona ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "2-1"
   },
   "Aston Villa FC__Paris Saint-Germain FC__2026-12-08T20:00:00Z": {
     "competition": "Ligue des Champions",
@@ -6046,8 +6046,8 @@
     "predicted_side": "away",
     "pick_label": "Double chance : Paris Saint-Germain FC ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "1-1"
   },
   "FC Bayern München__SK Slavia Praha__2026-12-08T20:00:00Z": {
     "competition": "Ligue des Champions",
@@ -6057,8 +6057,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : FC Bayern München ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "incorrect",
+    "final_score": "3-5"
   },
   "SSC Napoli__Club Brugge KV__2026-12-08T20:00:00Z": {
     "competition": "Ligue des Champions",
@@ -6068,8 +6068,8 @@
     "predicted_side": "away",
     "pick_label": "Double chance : Club Brugge KV ou nul",
     "confidence": "Moyenne",
-    "status": "pending",
-    "final_score": null
+    "status": "incorrect",
+    "final_score": "2-1"
   },
   "AS Roma__Sporting Clube de Portugal__2026-12-08T20:00:00Z": {
     "competition": "Ligue des Champions",
@@ -6079,8 +6079,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : AS Roma ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "0-0"
   },
   "Manchester United FC__RB Leipzig__2026-12-08T20:00:00Z": {
     "competition": "Ligue des Champions",
@@ -6090,8 +6090,8 @@
     "predicted_side": "away",
     "pick_label": "Double chance : RB Leipzig ou nul",
     "confidence": "Moyenne",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "1-1"
   },
   "PAE AEK__Galatasaray SK__2026-12-08T20:00:00Z": {
     "competition": "Ligue des Champions",
@@ -6101,8 +6101,8 @@
     "predicted_side": "away",
     "pick_label": "Double chance : Galatasaray SK ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "3-3"
   },
   "ŠK Slovan Bratislava__FK Shakhtar Donetsk__2026-12-09T17:45:00Z": {
     "competition": "Ligue des Champions",
@@ -6178,6 +6178,50 @@
     "predicted_side": "away",
     "pick_label": "Double chance : Toulouse FC ou nul",
     "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
+  },
+  "Elche CF__Sevilla FC__2026-12-11T20:00:00Z": {
+    "competition": "Liga",
+    "homeTeam": "Elche CF",
+    "awayTeam": "Sevilla FC",
+    "kickoff": "2026-12-11T20:00:00Z",
+    "predicted_side": "away",
+    "pick_label": "Double chance : Sevilla FC ou nul",
+    "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
+  },
+  "SC Paderborn 07__SV 07 Elversberg__2026-12-12T14:30:00Z": {
+    "competition": "Bundesliga",
+    "homeTeam": "SC Paderborn 07",
+    "awayTeam": "SV 07 Elversberg",
+    "kickoff": "2026-12-12T14:30:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : SC Paderborn 07 ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "VfB Stuttgart__1. FC Union Berlin__2026-12-12T14:30:00Z": {
+    "competition": "Bundesliga",
+    "homeTeam": "VfB Stuttgart",
+    "awayTeam": "1. FC Union Berlin",
+    "kickoff": "2026-12-12T14:30:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : VfB Stuttgart ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "Borussia Dortmund__FC Augsburg__2026-12-12T14:30:00Z": {
+    "competition": "Bundesliga",
+    "homeTeam": "Borussia Dortmund",
+    "awayTeam": "FC Augsburg",
+    "kickoff": "2026-12-12T14:30:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : Borussia Dortmund ou nul",
+    "confidence": "Élevée",
     "status": "pending",
     "final_score": null
   }
