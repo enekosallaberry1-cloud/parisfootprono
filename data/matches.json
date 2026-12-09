@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:40:45.616447+00:00",
+  "generated_at": "2026-12-09T20:29:20.700003+00:00",
   "date_from": "2026-12-06",
   "date_to": "2026-12-30",
   "count": 145,
@@ -411,83 +411,83 @@
       "awayScore": null,
       "analysis": {
         "home_form": {
-          "points": 8.5,
-          "goals_for": 8.5,
-          "goals_against": 7.5,
-          "goals_for_avg": 1.7,
-          "goals_against_avg": 1.5,
+          "points": 9.0,
+          "goals_for": 7.5,
+          "goals_against": 5.0,
+          "goals_for_avg": 1.5,
+          "goals_against_avg": 1.0,
           "matches_counted": 10,
           "results": [
-            "V",
             "N",
             "V",
             "D",
-            "V"
+            "V",
+            "N"
           ],
-          "last_match_date": "2026-12-06T20:00:00Z",
-          "last_match_away_win": true,
+          "last_match_date": "2026-12-09T17:45:00Z",
+          "last_match_away_win": false,
           "style_tag": "Profil équilibré"
         },
         "away_form": {
-          "points": 12.0,
-          "goals_for": 12.5,
-          "goals_against": 3.5,
-          "goals_for_avg": 2.5,
-          "goals_against_avg": 0.7,
+          "points": 11.0,
+          "goals_for": 10.5,
+          "goals_against": 3.0,
+          "goals_for_avg": 2.1,
+          "goals_against_avg": 0.6,
           "matches_counted": 10,
           "results": [
+            "V",
+            "V",
+            "V",
             "D",
-            "V",
-            "V",
-            "V",
-            "D"
+            "N"
           ],
-          "last_match_date": "2026-12-05T14:00:00Z",
+          "last_match_date": "2026-12-09T17:45:00Z",
           "last_match_away_win": false,
           "style_tag": "Équipe dominante, efficace et solide"
         },
         "head_to_head": {
-          "total_matches": 0,
+          "total_matches": 1,
           "home_wins": 0,
           "away_wins": 0,
           "draws": 0
         },
         "poisson": {
-          "home_win_pct": 35.3,
-          "draw_pct": 22.4,
-          "away_win_pct": 42.3,
-          "over_2_5_pct": 67.0,
-          "btts_pct": 67.4,
-          "lambda_home": 1.64,
-          "lambda_away": 1.81
+          "home_win_pct": 34.1,
+          "draw_pct": 23.3,
+          "away_win_pct": 42.6,
+          "over_2_5_pct": 62.0,
+          "btts_pct": 63.5,
+          "lambda_home": 1.5,
+          "lambda_away": 1.7
         },
-        "suggested_pick": "Double chance : Como 1907 ou nul",
-        "confidence": "Élevée",
-        "predicted_side": "away",
-        "score_diff": -5.4,
-        "rest_days_home": 2,
-        "rest_days_away": 4,
+        "suggested_pick": "Match équilibré / risque de surprise — aucune tendance statistique fiable",
+        "confidence": "Faible",
+        "predicted_side": null,
+        "score_diff": -0.9,
+        "rest_days_home": 0,
+        "rest_days_away": 0,
         "fatigue_home": "enchaînement serré",
-        "fatigue_away": "repos réduit",
-        "letdown_home": true,
+        "fatigue_away": "enchaînement serré",
+        "letdown_home": false,
         "letdown_away": false,
         "home_venue_record": {
-          "matches_played": 9,
-          "unbeaten_count": 7,
-          "unbeaten_rate": 0.78,
-          "current_unbeaten_streak": 0,
-          "avg_goals_for": 1.78,
-          "avg_goals_against": 1.22
+          "matches_played": 10,
+          "unbeaten_count": 8,
+          "unbeaten_rate": 0.8,
+          "current_unbeaten_streak": 1,
+          "avg_goals_for": 1.6,
+          "avg_goals_against": 1.1
         },
         "away_venue_record": {
           "matches_played": 10,
           "unbeaten_count": 6,
           "unbeaten_rate": 0.6,
-          "current_unbeaten_streak": 0,
-          "avg_goals_for": 2.4,
-          "avg_goals_against": 1.5
+          "current_unbeaten_streak": 1,
+          "avg_goals_for": 2.3,
+          "avg_goals_against": 1.4
         },
-        "surprise_risk": false,
+        "surprise_risk": true,
         "true_home_advantage": "home",
         "stakes_home": "Zone Europe / Europa League (6e place actuelle)",
         "stakes_away": "Course à la Ligue des Champions (4e place actuelle)"
@@ -508,11 +508,11 @@
       "analysis": {
         "home_form": {
           "points": 0.0,
-          "goals_for": 1.0,
-          "goals_against": 19.0,
-          "goals_for_avg": 0.2,
-          "goals_against_avg": 3.8,
-          "matches_counted": 5,
+          "goals_for": 0.85,
+          "goals_against": 18.35,
+          "goals_for_avg": 0.17,
+          "goals_against_avg": 3.67,
+          "matches_counted": 6,
           "results": [
             "D",
             "D",
@@ -520,70 +520,70 @@
             "D",
             "D"
           ],
-          "last_match_date": "2026-11-24T20:00:00Z",
+          "last_match_date": "2026-12-09T17:45:00Z",
           "last_match_away_win": false,
           "style_tag": "Défense friable, susceptible d'encaisser"
         },
         "away_form": {
-          "points": 4.0,
-          "goals_for": 4.0,
-          "goals_against": 5.0,
-          "goals_for_avg": 0.8,
-          "goals_against_avg": 1.0,
-          "matches_counted": 5,
+          "points": 5.83,
+          "goals_for": 5.85,
+          "goals_against": 4.15,
+          "goals_for_avg": 1.17,
+          "goals_against_avg": 0.83,
+          "matches_counted": 6,
           "results": [
-            "N",
             "V",
             "D",
             "D",
-            "D"
+            "D",
+            "V"
           ],
-          "last_match_date": "2026-11-25T20:00:00Z",
-          "last_match_away_win": false,
+          "last_match_date": "2026-12-09T17:45:00Z",
+          "last_match_away_win": true,
           "style_tag": "Profil équilibré"
         },
         "head_to_head": {
-          "total_matches": 0,
+          "total_matches": 1,
           "home_wins": 0,
           "away_wins": 0,
           "draws": 0
         },
         "poisson": {
-          "home_win_pct": 12.2,
-          "draw_pct": 25.8,
-          "away_win_pct": 62.1,
-          "over_2_5_pct": 32.3,
-          "btts_pct": 30.6,
-          "lambda_home": 0.5,
-          "lambda_away": 1.5
+          "home_win_pct": 5.2,
+          "draw_pct": 17.3,
+          "away_win_pct": 77.4,
+          "over_2_5_pct": 41.3,
+          "btts_pct": 24.6,
+          "lambda_home": 0.34,
+          "lambda_away": 2.0
         },
         "suggested_pick": "Double chance : FK Shakhtar Donetsk ou nul",
         "confidence": "Élevée",
         "predicted_side": "away",
-        "score_diff": -8.6,
-        "rest_days_home": 14,
-        "rest_days_away": 13,
-        "fatigue_home": "fraîche",
-        "fatigue_away": "fraîche",
+        "score_diff": -10.8,
+        "rest_days_home": 0,
+        "rest_days_away": 0,
+        "fatigue_home": "enchaînement serré",
+        "fatigue_away": "enchaînement serré",
         "letdown_home": false,
-        "letdown_away": false,
+        "letdown_away": true,
         "home_venue_record": {
-          "matches_played": 2,
+          "matches_played": 3,
           "unbeaten_count": 0,
           "unbeaten_rate": 0.0,
           "current_unbeaten_streak": 0,
           "avg_goals_for": 0.0,
-          "avg_goals_against": 2.5
+          "avg_goals_against": 2.67
         },
         "away_venue_record": {
-          "matches_played": 2,
-          "unbeaten_count": 1,
-          "unbeaten_rate": 0.5,
-          "current_unbeaten_streak": 0,
-          "avg_goals_for": 0.5,
-          "avg_goals_against": 1.0
+          "matches_played": 3,
+          "unbeaten_count": 2,
+          "unbeaten_rate": 0.67,
+          "current_unbeaten_streak": 1,
+          "avg_goals_for": 1.33,
+          "avg_goals_against": 0.67
         },
-        "surprise_risk": false,
+        "surprise_risk": true,
         "true_home_advantage": "home",
         "stakes_home": "Lutte pour le maintien (36e place actuelle)",
         "stakes_away": "Milieu de tableau, enjeu limité (28e place actuelle)"
@@ -592,7 +592,7 @@
     {
       "competition": "Liga",
       "utcDate": "2026-12-09T19:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 8,
       "stage": "REGULAR_SEASON",
       "homeTeam": "Rayo Vallecano de Madrid",
@@ -600,90 +600,8 @@
       "awayTeam": "Athletic Club",
       "awayCrest": "https://crests.football-data.org/77.png",
       "homeScore": 0,
-      "awayScore": 0,
-      "analysis": {
-        "home_form": {
-          "points": 7.0,
-          "goals_for": 5.5,
-          "goals_against": 6.5,
-          "goals_for_avg": 1.1,
-          "goals_against_avg": 1.3,
-          "matches_counted": 10,
-          "results": [
-            "V",
-            "D",
-            "D",
-            "V",
-            "V"
-          ],
-          "last_match_date": "2026-12-05T15:15:00Z",
-          "last_match_away_win": false,
-          "style_tag": "Profil équilibré"
-        },
-        "away_form": {
-          "points": 7.0,
-          "goals_for": 7.0,
-          "goals_against": 5.5,
-          "goals_for_avg": 1.4,
-          "goals_against_avg": 1.1,
-          "matches_counted": 10,
-          "results": [
-            "V",
-            "N",
-            "D",
-            "V",
-            "N"
-          ],
-          "last_match_date": "2026-12-06T15:15:00Z",
-          "last_match_away_win": false,
-          "style_tag": "Profil équilibré"
-        },
-        "head_to_head": {
-          "total_matches": 5,
-          "home_wins": 0,
-          "away_wins": 0,
-          "draws": 0
-        },
-        "poisson": {
-          "home_win_pct": 42.6,
-          "draw_pct": 24.9,
-          "away_win_pct": 32.5,
-          "over_2_5_pct": 54.1,
-          "btts_pct": 57.3,
-          "lambda_home": 1.54,
-          "lambda_away": 1.31
-        },
-        "suggested_pick": "Match équilibré / risque de surprise — aucune tendance statistique fiable",
-        "confidence": "Faible",
-        "predicted_side": null,
-        "score_diff": 2.2,
-        "rest_days_home": 4,
-        "rest_days_away": 3,
-        "fatigue_home": "repos réduit",
-        "fatigue_away": "enchaînement serré",
-        "letdown_home": false,
-        "letdown_away": false,
-        "home_venue_record": {
-          "matches_played": 7,
-          "unbeaten_count": 5,
-          "unbeaten_rate": 0.71,
-          "current_unbeaten_streak": 1,
-          "avg_goals_for": 1.57,
-          "avg_goals_against": 1.29
-        },
-        "away_venue_record": {
-          "matches_played": 6,
-          "unbeaten_count": 4,
-          "unbeaten_rate": 0.67,
-          "current_unbeaten_streak": 2,
-          "avg_goals_for": 1.33,
-          "avg_goals_against": 1.5
-        },
-        "surprise_risk": false,
-        "true_home_advantage": "home",
-        "stakes_home": "Milieu de tableau, enjeu limité (13e place actuelle)",
-        "stakes_away": "Milieu de tableau, enjeu limité (8e place actuelle)"
-      }
+      "awayScore": 3,
+      "analysis": null
     },
     {
       "competition": "Ligue des Champions",
@@ -2329,7 +2247,89 @@
       "awayCrest": "https://crests.football-data.org/67.png",
       "homeScore": null,
       "awayScore": null,
-      "analysis": null
+      "analysis": {
+        "home_form": {
+          "points": 3.0,
+          "goals_for": 5.5,
+          "goals_against": 9.0,
+          "goals_for_avg": 1.1,
+          "goals_against_avg": 1.8,
+          "matches_counted": 10,
+          "results": [
+            "D",
+            "D",
+            "N",
+            "D",
+            "D"
+          ],
+          "last_match_date": "2026-12-05T15:00:00Z",
+          "last_match_away_win": false,
+          "style_tag": "Défense friable, susceptible d'encaisser"
+        },
+        "away_form": {
+          "points": 7.0,
+          "goals_for": 5.5,
+          "goals_against": 6.0,
+          "goals_for_avg": 1.1,
+          "goals_against_avg": 1.2,
+          "matches_counted": 10,
+          "results": [
+            "N",
+            "N",
+            "V",
+            "V",
+            "D"
+          ],
+          "last_match_date": "2026-12-06T14:00:00Z",
+          "last_match_away_win": false,
+          "style_tag": "Profil équilibré"
+        },
+        "head_to_head": {
+          "total_matches": 5,
+          "home_wins": 0,
+          "away_wins": 0,
+          "draws": 0
+        },
+        "poisson": {
+          "home_win_pct": 37.4,
+          "draw_pct": 25.1,
+          "away_win_pct": 37.4,
+          "over_2_5_pct": 53.8,
+          "btts_pct": 57.3,
+          "lambda_home": 1.42,
+          "lambda_away": 1.42
+        },
+        "suggested_pick": "Double chance : Newcastle United FC ou nul",
+        "confidence": "Moyenne",
+        "predicted_side": "away",
+        "score_diff": -2.7,
+        "rest_days_home": 7,
+        "rest_days_away": 6,
+        "fatigue_home": "fraîche",
+        "fatigue_away": null,
+        "letdown_home": false,
+        "letdown_away": false,
+        "home_venue_record": {
+          "matches_played": 6,
+          "unbeaten_count": 4,
+          "unbeaten_rate": 0.67,
+          "current_unbeaten_streak": 1,
+          "avg_goals_for": 1.33,
+          "avg_goals_against": 1.5
+        },
+        "away_venue_record": {
+          "matches_played": 6,
+          "unbeaten_count": 4,
+          "unbeaten_rate": 0.67,
+          "current_unbeaten_streak": 3,
+          "avg_goals_for": 1.33,
+          "avg_goals_against": 1.5
+        },
+        "surprise_risk": false,
+        "true_home_advantage": "home",
+        "stakes_home": "Milieu de tableau, enjeu limité (17e place actuelle)",
+        "stakes_away": "Milieu de tableau, enjeu limité (12e place actuelle)"
+      }
     },
     {
       "competition": "Premier League",

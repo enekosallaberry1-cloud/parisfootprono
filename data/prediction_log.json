@@ -6224,5 +6224,16 @@
     "confidence": "Élevée",
     "status": "pending",
     "final_score": null
+  },
+  "Ipswich Town FC__Newcastle United FC__2026-12-12T15:00:00Z": {
+    "competition": "Premier League",
+    "homeTeam": "Ipswich Town FC",
+    "awayTeam": "Newcastle United FC",
+    "kickoff": "2026-12-12T15:00:00Z",
+    "predicted_side": "away",
+    "pick_label": "Double chance : Newcastle United FC ou nul",
+    "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
   }
 }
