@@ -1,234 +1,10 @@
 {
-  "generated_at": "2026-12-09T20:29:20.700003+00:00",
-  "date_from": "2026-12-06",
-  "date_to": "2026-12-30",
-  "count": 145,
+  "generated_at": "2026-12-10T13:59:10.293791+00:00",
+  "date_from": "2026-12-07",
+  "date_to": "2026-12-31",
+  "count": 129,
   "deep_analysis_count": 20,
   "matches": [
-    {
-      "competition": "Serie A",
-      "utcDate": "2026-12-06T11:30:00Z",
-      "status": "FINISHED",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Genoa CFC",
-      "homeCrest": "https://crests.football-data.org/107.png",
-      "awayTeam": "Torino FC",
-      "awayCrest": "https://crests.football-data.org/586.png",
-      "homeScore": 2,
-      "awayScore": 2,
-      "analysis": null
-    },
-    {
-      "competition": "Liga",
-      "utcDate": "2026-12-06T13:00:00Z",
-      "status": "FINISHED",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "CA Osasuna",
-      "homeCrest": "https://crests.football-data.org/79.png",
-      "awayTeam": "Elche CF",
-      "awayCrest": "https://crests.football-data.org/285.png",
-      "homeScore": 2,
-      "awayScore": 0,
-      "analysis": null
-    },
-    {
-      "competition": "Premier League",
-      "utcDate": "2026-12-06T14:00:00Z",
-      "status": "FINISHED",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Newcastle United FC",
-      "homeCrest": "https://crests.football-data.org/67.png",
-      "awayTeam": "Sunderland AFC",
-      "awayCrest": "https://crests.football-data.org/71.png",
-      "homeScore": 0,
-      "awayScore": 1,
-      "analysis": null
-    },
-    {
-      "competition": "Premier League",
-      "utcDate": "2026-12-06T14:00:00Z",
-      "status": "FINISHED",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Everton FC",
-      "homeCrest": "https://crests.football-data.org/62.png",
-      "awayTeam": "Fulham FC",
-      "awayCrest": "https://crests.football-data.org/63.png",
-      "homeScore": 2,
-      "awayScore": 2,
-      "analysis": null
-    },
-    {
-      "competition": "Serie A",
-      "utcDate": "2026-12-06T14:00:00Z",
-      "status": "FINISHED",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "SS Lazio",
-      "homeCrest": "https://crests.football-data.org/110.png",
-      "awayTeam": "Atalanta BC",
-      "awayCrest": "https://crests.football-data.org/102.png",
-      "homeScore": 2,
-      "awayScore": 2,
-      "analysis": null
-    },
-    {
-      "competition": "Ligue 1",
-      "utcDate": "2026-12-06T14:00:00Z",
-      "status": "FINISHED",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "ES Troyes AC",
-      "homeCrest": "https://crests.football-data.org/531.png",
-      "awayTeam": "Olympique Lyonnais",
-      "awayCrest": "https://crests.football-data.org/523.png",
-      "homeScore": 1,
-      "awayScore": 2,
-      "analysis": null
-    },
-    {
-      "competition": "Bundesliga",
-      "utcDate": "2026-12-06T14:30:00Z",
-      "status": "FINISHED",
-      "matchday": 12,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "FC Schalke 04",
-      "homeCrest": "https://crests.football-data.org/6.png",
-      "awayTeam": "Borussia Dortmund",
-      "awayCrest": "https://crests.football-data.org/4.png",
-      "homeScore": 0,
-      "awayScore": 1,
-      "analysis": null
-    },
-    {
-      "competition": "Liga",
-      "utcDate": "2026-12-06T15:15:00Z",
-      "status": "FINISHED",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Athletic Club",
-      "homeCrest": "https://crests.football-data.org/77.png",
-      "awayTeam": "Real Madrid CF",
-      "awayCrest": "https://crests.football-data.org/86.png",
-      "homeScore": 1,
-      "awayScore": 1,
-      "analysis": null
-    },
-    {
-      "competition": "Ligue 1",
-      "utcDate": "2026-12-06T16:15:00Z",
-      "status": "FINISHED",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Stade Rennais FC 1901",
-      "homeCrest": "https://crests.football-data.org/529.png",
-      "awayTeam": "Stade Brestois 29",
-      "awayCrest": "https://crests.football-data.org/512.png",
-      "homeScore": 4,
-      "awayScore": 3,
-      "analysis": null
-    },
-    {
-      "competition": "Premier League",
-      "utcDate": "2026-12-06T16:30:00Z",
-      "status": "FINISHED",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Tottenham Hotspur FC",
-      "homeCrest": "https://crests.football-data.org/73.png",
-      "awayTeam": "Arsenal FC",
-      "awayCrest": "https://crests.football-data.org/57.png",
-      "homeScore": 1,
-      "awayScore": 1,
-      "analysis": null
-    },
-    {
-      "competition": "Bundesliga",
-      "utcDate": "2026-12-06T16:30:00Z",
-      "status": "FINISHED",
-      "matchday": 12,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "SV 07 Elversberg",
-      "homeCrest": "https://crests.football-data.org/719.png",
-      "awayTeam": "VfB Stuttgart",
-      "awayCrest": "https://crests.football-data.org/10.png",
-      "homeScore": 5,
-      "awayScore": 2,
-      "analysis": null
-    },
-    {
-      "competition": "Serie A",
-      "utcDate": "2026-12-06T17:00:00Z",
-      "status": "FINISHED",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Juventus FC",
-      "homeCrest": "https://crests.football-data.org/109.png",
-      "awayTeam": "Udinese Calcio",
-      "awayCrest": "https://crests.football-data.org/115.png",
-      "homeScore": 4,
-      "awayScore": 0,
-      "analysis": null
-    },
-    {
-      "competition": "Liga",
-      "utcDate": "2026-12-06T17:30:00Z",
-      "status": "FINISHED",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Getafe CF",
-      "homeCrest": "https://crests.football-data.org/82.png",
-      "awayTeam": "Valencia CF",
-      "awayCrest": "https://crests.football-data.org/95.png",
-      "homeScore": 0,
-      "awayScore": 3,
-      "analysis": null
-    },
-    {
-      "competition": "Serie A",
-      "utcDate": "2026-12-06T19:45:00Z",
-      "status": "FINISHED",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "AC Milan",
-      "homeCrest": "https://crests.football-data.org/98.png",
-      "awayTeam": "Parma Calcio 1913",
-      "awayCrest": "https://crests.football-data.org/112.png",
-      "homeScore": 1,
-      "awayScore": 0,
-      "analysis": null
-    },
-    {
-      "competition": "Ligue 1",
-      "utcDate": "2026-12-06T19:45:00Z",
-      "status": "FINISHED",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Olympique de Marseille",
-      "homeCrest": "https://crests.football-data.org/516.png",
-      "awayTeam": "OGC Nice",
-      "awayCrest": "https://crests.football-data.org/522.png",
-      "homeScore": 1,
-      "awayScore": 0,
-      "analysis": null
-    },
-    {
-      "competition": "Liga",
-      "utcDate": "2026-12-06T20:00:00Z",
-      "status": "FINISHED",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Club Atlético de Madrid",
-      "homeCrest": "https://crests.football-data.org/78.png",
-      "awayTeam": "Real Betis Balompié",
-      "awayCrest": "https://crests.football-data.org/90.png",
-      "homeScore": 5,
-      "awayScore": 6,
-      "analysis": null
-    },
     {
       "competition": "Serie A",
       "utcDate": "2026-12-07T17:30:00Z",
@@ -489,7 +265,7 @@
         },
         "surprise_risk": true,
         "true_home_advantage": "home",
-        "stakes_home": "Zone Europe / Europa League (6e place actuelle)",
+        "stakes_home": "Zone Europe / Europa League (5e place actuelle)",
         "stakes_away": "Course à la Ligue des Champions (4e place actuelle)"
       }
     },
@@ -586,13 +362,13 @@
         "surprise_risk": true,
         "true_home_advantage": "home",
         "stakes_home": "Lutte pour le maintien (36e place actuelle)",
-        "stakes_away": "Milieu de tableau, enjeu limité (28e place actuelle)"
+        "stakes_away": "Milieu de tableau, enjeu limité (21e place actuelle)"
       }
     },
     {
       "competition": "Liga",
       "utcDate": "2026-12-09T19:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 8,
       "stage": "REGULAR_SEASON",
       "homeTeam": "Rayo Vallecano de Madrid",
@@ -600,7 +376,7 @@
       "awayTeam": "Athletic Club",
       "awayCrest": "https://crests.football-data.org/77.png",
       "homeScore": 0,
-      "awayScore": 3,
+      "awayScore": 5,
       "analysis": null
     },
     {
@@ -617,86 +393,86 @@
       "awayScore": null,
       "analysis": {
         "home_form": {
-          "points": 9.0,
+          "points": 8.5,
           "goals_for": 7.5,
-          "goals_against": 5.0,
+          "goals_against": 6.0,
           "goals_for_avg": 1.5,
-          "goals_against_avg": 1.0,
+          "goals_against_avg": 1.2,
           "matches_counted": 10,
           "results": [
             "N",
             "N",
             "N",
             "N",
-            "N"
+            "D"
           ],
-          "last_match_date": "2026-12-06T16:30:00Z",
+          "last_match_date": "2026-12-09T20:00:00Z",
           "last_match_away_win": false,
           "style_tag": "Profil équilibré"
         },
         "away_form": {
           "points": 12.5,
           "goals_for": 14.0,
-          "goals_against": 4.5,
+          "goals_against": 5.0,
           "goals_for_avg": 2.8,
-          "goals_against_avg": 0.9,
+          "goals_against_avg": 1.0,
           "matches_counted": 10,
           "results": [
             "V",
-            "V",
             "D",
             "V",
-            "N"
+            "N",
+            "V"
           ],
-          "last_match_date": "2026-12-06T15:15:00Z",
-          "last_match_away_win": false,
+          "last_match_date": "2026-12-09T20:00:00Z",
+          "last_match_away_win": true,
           "style_tag": "Équipe dominante, efficace et solide"
         },
         "head_to_head": {
-          "total_matches": 4,
+          "total_matches": 5,
           "home_wins": 0,
           "away_wins": 0,
           "draws": 0
         },
         "poisson": {
-          "home_win_pct": 40.1,
-          "draw_pct": 23.8,
-          "away_win_pct": 36.2,
-          "over_2_5_pct": 60.1,
-          "btts_pct": 62.2,
-          "lambda_home": 1.6,
-          "lambda_away": 1.51
+          "home_win_pct": 33.9,
+          "draw_pct": 21.9,
+          "away_win_pct": 44.1,
+          "over_2_5_pct": 68.8,
+          "btts_pct": 68.7,
+          "lambda_home": 1.65,
+          "lambda_away": 1.9
         },
         "suggested_pick": "Double chance : Real Madrid CF ou nul",
         "confidence": "Moyenne",
         "predicted_side": "away",
-        "score_diff": -2.9,
-        "rest_days_home": 3,
-        "rest_days_away": 3,
+        "score_diff": -4.5,
+        "rest_days_home": 0,
+        "rest_days_away": 0,
         "fatigue_home": "enchaînement serré",
         "fatigue_away": "enchaînement serré",
         "letdown_home": false,
-        "letdown_away": false,
+        "letdown_away": true,
         "home_venue_record": {
-          "matches_played": 8,
+          "matches_played": 9,
           "unbeaten_count": 8,
-          "unbeaten_rate": 1.0,
-          "current_unbeaten_streak": 8,
+          "unbeaten_rate": 0.89,
+          "current_unbeaten_streak": 0,
           "avg_goals_for": 2.0,
-          "avg_goals_against": 0.62
+          "avg_goals_against": 1.0
         },
         "away_venue_record": {
           "matches_played": 10,
-          "unbeaten_count": 8,
-          "unbeaten_rate": 0.8,
-          "current_unbeaten_streak": 7,
-          "avg_goals_for": 2.4,
-          "avg_goals_against": 1.2
+          "unbeaten_count": 9,
+          "unbeaten_rate": 0.9,
+          "current_unbeaten_streak": 8,
+          "avg_goals_for": 2.8,
+          "avg_goals_against": 1.3
         },
         "surprise_risk": true,
         "true_home_advantage": "home",
-        "stakes_home": "Milieu de tableau, enjeu limité (7e place actuelle)",
-        "stakes_away": "Course à la Ligue des Champions (2e place actuelle)"
+        "stakes_home": "Milieu de tableau, enjeu limité (9e place actuelle)",
+        "stakes_away": "Course à la Ligue des Champions (1e place actuelle)"
       }
     },
     {
@@ -713,85 +489,85 @@
       "awayScore": null,
       "analysis": {
         "home_form": {
-          "points": 10.5,
-          "goals_for": 6.5,
-          "goals_against": 4.0,
-          "goals_for_avg": 1.3,
-          "goals_against_avg": 0.8,
+          "points": 11.5,
+          "goals_for": 7.5,
+          "goals_against": 4.5,
+          "goals_for_avg": 1.5,
+          "goals_against_avg": 0.9,
           "matches_counted": 10,
           "results": [
-            "V",
             "V",
             "N",
             "D",
+            "V",
             "V"
           ],
-          "last_match_date": "2026-12-06T14:30:00Z",
-          "last_match_away_win": true,
-          "style_tag": "Registre fermé et défensif"
-        },
-        "away_form": {
-          "points": 11.5,
-          "goals_for": 12.5,
-          "goals_against": 6.0,
-          "goals_for_avg": 2.5,
-          "goals_against_avg": 1.2,
-          "matches_counted": 10,
-          "results": [
-            "V",
-            "N",
-            "V",
-            "V",
-            "N"
-          ],
-          "last_match_date": "2026-12-05T17:00:00Z",
+          "last_match_date": "2026-12-09T20:00:00Z",
           "last_match_away_win": false,
           "style_tag": "Profil équilibré"
         },
+        "away_form": {
+          "points": 10.0,
+          "goals_for": 12.5,
+          "goals_against": 7.0,
+          "goals_for_avg": 2.5,
+          "goals_against_avg": 1.4,
+          "matches_counted": 10,
+          "results": [
+            "N",
+            "V",
+            "V",
+            "N",
+            "D"
+          ],
+          "last_match_date": "2026-12-09T20:00:00Z",
+          "last_match_away_win": false,
+          "style_tag": "Matchs ouverts, beaucoup de buts des deux côtés"
+        },
         "head_to_head": {
-          "total_matches": 3,
+          "total_matches": 4,
           "home_wins": 0,
           "away_wins": 0,
           "draws": 0
         },
         "poisson": {
-          "home_win_pct": 43.6,
+          "home_win_pct": 45.1,
           "draw_pct": 22.0,
-          "away_win_pct": 34.4,
-          "over_2_5_pct": 68.9,
-          "btts_pct": 68.8,
-          "lambda_home": 1.89,
-          "lambda_away": 1.67
+          "away_win_pct": 32.8,
+          "over_2_5_pct": 67.9,
+          "btts_pct": 67.9,
+          "lambda_home": 1.9,
+          "lambda_away": 1.6
         },
-        "suggested_pick": "Match équilibré / risque de surprise — aucune tendance statistique fiable",
-        "confidence": "Faible",
-        "predicted_side": null,
-        "score_diff": -2.3,
-        "rest_days_home": 3,
-        "rest_days_away": 4,
+        "suggested_pick": "Double chance : Borussia Dortmund ou nul",
+        "confidence": "Moyenne",
+        "predicted_side": "home",
+        "score_diff": 3.5,
+        "rest_days_home": 0,
+        "rest_days_away": 0,
         "fatigue_home": "enchaînement serré",
-        "fatigue_away": "repos réduit",
-        "letdown_home": true,
+        "fatigue_away": "enchaînement serré",
+        "letdown_home": false,
         "letdown_away": false,
         "home_venue_record": {
-          "matches_played": 8,
-          "unbeaten_count": 7,
-          "unbeaten_rate": 0.88,
-          "current_unbeaten_streak": 0,
+          "matches_played": 9,
+          "unbeaten_count": 8,
+          "unbeaten_rate": 0.89,
+          "current_unbeaten_streak": 1,
           "avg_goals_for": 2.0,
           "avg_goals_against": 1.0
         },
         "away_venue_record": {
-          "matches_played": 9,
+          "matches_played": 10,
           "unbeaten_count": 7,
-          "unbeaten_rate": 0.78,
-          "current_unbeaten_streak": 3,
-          "avg_goals_for": 2.33,
-          "avg_goals_against": 1.78
+          "unbeaten_rate": 0.7,
+          "current_unbeaten_streak": 0,
+          "avg_goals_for": 2.2,
+          "avg_goals_against": 1.8
         },
-        "surprise_risk": false,
+        "surprise_risk": true,
         "true_home_advantage": "home",
-        "stakes_home": "Milieu de tableau, enjeu limité (11e place actuelle)",
+        "stakes_home": "Zone Europe / Europa League (6e place actuelle)",
         "stakes_away": "Milieu de tableau, enjeu limité (13e place actuelle)"
       }
     },
@@ -809,21 +585,21 @@
       "awayScore": null,
       "analysis": {
         "home_form": {
-          "points": 9.5,
+          "points": 10.0,
           "goals_for": 13.5,
-          "goals_against": 7.0,
+          "goals_against": 6.5,
           "goals_for_avg": 2.7,
-          "goals_against_avg": 1.4,
+          "goals_against_avg": 1.3,
           "matches_counted": 10,
           "results": [
             "V",
-            "V",
             "D",
             "V",
-            "V"
+            "V",
+            "N"
           ],
-          "last_match_date": "2026-12-05T19:00:00Z",
-          "last_match_away_win": true,
+          "last_match_date": "2026-12-09T20:00:00Z",
+          "last_match_away_win": false,
           "style_tag": "Matchs ouverts, beaucoup de buts des deux côtés"
         },
         "away_form": {
@@ -836,11 +612,11 @@
           "results": [
             "V",
             "V",
-            "V",
             "D",
-            "D"
+            "D",
+            "N"
           ],
-          "last_match_date": "2026-12-06T20:00:00Z",
+          "last_match_date": "2026-12-09T20:00:00Z",
           "last_match_away_win": false,
           "style_tag": "Profil équilibré"
         },
@@ -851,44 +627,44 @@
           "draws": 0
         },
         "poisson": {
-          "home_win_pct": 54.8,
-          "draw_pct": 21.3,
-          "away_win_pct": 23.9,
-          "over_2_5_pct": 64.9,
-          "btts_pct": 63.3,
-          "lambda_home": 2.05,
-          "lambda_away": 1.29
+          "home_win_pct": 49.2,
+          "draw_pct": 22.7,
+          "away_win_pct": 28.1,
+          "over_2_5_pct": 62.0,
+          "btts_pct": 62.4,
+          "lambda_home": 1.85,
+          "lambda_away": 1.35
         },
         "suggested_pick": "Double chance : PSV ou nul",
         "confidence": "Élevée",
         "predicted_side": "home",
-        "score_diff": 5.6,
-        "rest_days_home": 4,
-        "rest_days_away": 3,
-        "fatigue_home": "repos réduit",
+        "score_diff": 6.0,
+        "rest_days_home": 0,
+        "rest_days_away": 0,
+        "fatigue_home": "enchaînement serré",
         "fatigue_away": "enchaînement serré",
-        "letdown_home": true,
+        "letdown_home": false,
         "letdown_away": false,
         "home_venue_record": {
-          "matches_played": 9,
-          "unbeaten_count": 8,
-          "unbeaten_rate": 0.89,
-          "current_unbeaten_streak": 1,
-          "avg_goals_for": 3.0,
-          "avg_goals_against": 0.89
+          "matches_played": 10,
+          "unbeaten_count": 9,
+          "unbeaten_rate": 0.9,
+          "current_unbeaten_streak": 2,
+          "avg_goals_for": 2.8,
+          "avg_goals_against": 0.9
         },
         "away_venue_record": {
           "matches_played": 10,
-          "unbeaten_count": 7,
-          "unbeaten_rate": 0.7,
-          "current_unbeaten_streak": 0,
-          "avg_goals_for": 1.7,
-          "avg_goals_against": 1.1
+          "unbeaten_count": 8,
+          "unbeaten_rate": 0.8,
+          "current_unbeaten_streak": 1,
+          "avg_goals_for": 1.8,
+          "avg_goals_against": 0.9
         },
         "surprise_risk": true,
         "true_home_advantage": "home",
         "stakes_home": "Milieu de tableau, enjeu limité (31e place actuelle)",
-        "stakes_away": "Milieu de tableau, enjeu limité (20e place actuelle)"
+        "stakes_away": "Milieu de tableau, enjeu limité (19e place actuelle)"
       }
     },
     {
@@ -905,22 +681,22 @@
       "awayScore": null,
       "analysis": {
         "home_form": {
-          "points": 9.5,
-          "goals_for": 10.5,
-          "goals_against": 6.5,
-          "goals_for_avg": 2.1,
-          "goals_against_avg": 1.3,
+          "points": 8.0,
+          "goals_for": 9.0,
+          "goals_against": 6.0,
+          "goals_for_avg": 1.8,
+          "goals_against_avg": 1.2,
           "matches_counted": 10,
           "results": [
             "V",
-            "V",
             "N",
             "V",
+            "D",
             "D"
           ],
-          "last_match_date": "2026-12-05T12:30:00Z",
+          "last_match_date": "2026-12-09T20:00:00Z",
           "last_match_away_win": false,
-          "style_tag": "Matchs ouverts, beaucoup de buts des deux côtés"
+          "style_tag": "Profil équilibré"
         },
         "away_form": {
           "points": 11.0,
@@ -933,11 +709,11 @@
             "V",
             "V",
             "V",
-            "V",
-            "N"
+            "N",
+            "V"
           ],
-          "last_match_date": "2026-12-05T18:00:00Z",
-          "last_match_away_win": false,
+          "last_match_date": "2026-12-09T20:00:00Z",
+          "last_match_away_win": true,
           "style_tag": "Équipe dominante, efficace et solide"
         },
         "head_to_head": {
@@ -947,44 +723,44 @@
           "draws": 0
         },
         "poisson": {
-          "home_win_pct": 30.8,
-          "draw_pct": 23.9,
-          "away_win_pct": 45.3,
+          "home_win_pct": 29.4,
+          "draw_pct": 23.8,
+          "away_win_pct": 46.8,
           "over_2_5_pct": 57.7,
-          "btts_pct": 59.7,
-          "lambda_home": 1.33,
-          "lambda_away": 1.67
+          "btts_pct": 59.5,
+          "lambda_home": 1.3,
+          "lambda_away": 1.7
         },
         "suggested_pick": "Match équilibré / risque de surprise — aucune tendance statistique fiable",
         "confidence": "Faible",
         "predicted_side": null,
-        "score_diff": -0.6,
-        "rest_days_home": 4,
-        "rest_days_away": 4,
-        "fatigue_home": "repos réduit",
-        "fatigue_away": "repos réduit",
+        "score_diff": -2.1,
+        "rest_days_home": 0,
+        "rest_days_away": 0,
+        "fatigue_home": "enchaînement serré",
+        "fatigue_away": "enchaînement serré",
         "letdown_home": false,
-        "letdown_away": false,
+        "letdown_away": true,
         "home_venue_record": {
-          "matches_played": 9,
+          "matches_played": 10,
           "unbeaten_count": 7,
-          "unbeaten_rate": 0.78,
-          "current_unbeaten_streak": 2,
-          "avg_goals_for": 1.78,
-          "avg_goals_against": 1.22
+          "unbeaten_rate": 0.7,
+          "current_unbeaten_streak": 0,
+          "avg_goals_for": 1.7,
+          "avg_goals_against": 1.3
         },
         "away_venue_record": {
-          "matches_played": 9,
-          "unbeaten_count": 8,
-          "unbeaten_rate": 0.89,
-          "current_unbeaten_streak": 4,
-          "avg_goals_for": 2.11,
-          "avg_goals_against": 0.89
+          "matches_played": 10,
+          "unbeaten_count": 9,
+          "unbeaten_rate": 0.9,
+          "current_unbeaten_streak": 5,
+          "avg_goals_for": 2.1,
+          "avg_goals_against": 0.9
         },
-        "surprise_risk": false,
+        "surprise_risk": true,
         "true_home_advantage": "home",
-        "stakes_home": "Zone Europe / Europa League (5e place actuelle)",
-        "stakes_away": "Milieu de tableau, enjeu limité (27e place actuelle)"
+        "stakes_home": "Milieu de tableau, enjeu limité (7e place actuelle)",
+        "stakes_away": "Milieu de tableau, enjeu limité (14e place actuelle)"
       }
     },
     {
@@ -1002,85 +778,85 @@
       "analysis": {
         "home_form": {
           "points": 5.0,
-          "goals_for": 7.0,
-          "goals_against": 12.0,
-          "goals_for_avg": 1.4,
-          "goals_against_avg": 2.4,
+          "goals_for": 7.5,
+          "goals_against": 11.5,
+          "goals_for_avg": 1.5,
+          "goals_against_avg": 2.3,
           "matches_counted": 10,
           "results": [
-            "D",
             "N",
             "D",
             "V",
-            "D"
+            "D",
+            "V"
           ],
-          "last_match_date": "2026-12-05T19:45:00Z",
+          "last_match_date": "2026-12-09T20:00:00Z",
           "last_match_away_win": false,
           "style_tag": "Défense friable, susceptible d'encaisser"
         },
         "away_form": {
-          "points": 7.0,
-          "goals_for": 5.0,
-          "goals_against": 9.0,
-          "goals_for_avg": 1.0,
-          "goals_against_avg": 1.8,
-          "matches_counted": 5,
+          "points": 5.83,
+          "goals_for": 4.15,
+          "goals_against": 10.85,
+          "goals_for_avg": 0.83,
+          "goals_against_avg": 2.17,
+          "matches_counted": 6,
           "results": [
-            "D",
             "V",
             "D",
             "N",
-            "V"
+            "V",
+            "D"
           ],
-          "last_match_date": "2026-11-24T17:45:00Z",
+          "last_match_date": "2026-12-09T20:00:00Z",
           "last_match_away_win": false,
           "style_tag": "Défense friable, susceptible d'encaisser"
         },
         "head_to_head": {
-          "total_matches": 0,
+          "total_matches": 1,
           "home_wins": 0,
           "away_wins": 0,
           "draws": 0
         },
         "poisson": {
-          "home_win_pct": 59.6,
-          "draw_pct": 17.0,
-          "away_win_pct": 23.4,
-          "over_2_5_pct": 85.5,
-          "btts_pct": 79.8,
-          "lambda_home": 2.92,
-          "lambda_away": 1.86
+          "home_win_pct": 67.3,
+          "draw_pct": 15.8,
+          "away_win_pct": 17.0,
+          "over_2_5_pct": 82.2,
+          "btts_pct": 73.7,
+          "lambda_home": 2.96,
+          "lambda_away": 1.5
         },
-        "suggested_pick": "Match équilibré / risque de surprise — aucune tendance statistique fiable",
-        "confidence": "Faible",
-        "predicted_side": null,
-        "score_diff": -0.3,
-        "rest_days_home": 4,
-        "rest_days_away": 15,
-        "fatigue_home": "repos réduit",
-        "fatigue_away": "fraîche",
+        "suggested_pick": "Double chance : Racing Club de Lens ou nul",
+        "confidence": "Moyenne",
+        "predicted_side": "home",
+        "score_diff": 3.6,
+        "rest_days_home": 0,
+        "rest_days_away": 0,
+        "fatigue_home": "enchaînement serré",
+        "fatigue_away": "enchaînement serré",
         "letdown_home": false,
         "letdown_away": false,
         "home_venue_record": {
-          "matches_played": 9,
-          "unbeaten_count": 4,
-          "unbeaten_rate": 0.44,
-          "current_unbeaten_streak": 0,
-          "avg_goals_for": 1.33,
-          "avg_goals_against": 2.22
+          "matches_played": 10,
+          "unbeaten_count": 5,
+          "unbeaten_rate": 0.5,
+          "current_unbeaten_streak": 1,
+          "avg_goals_for": 1.6,
+          "avg_goals_against": 2.0
         },
         "away_venue_record": {
-          "matches_played": 2,
+          "matches_played": 3,
           "unbeaten_count": 0,
           "unbeaten_rate": 0.0,
           "current_unbeaten_streak": 0,
-          "avg_goals_for": 1.5,
-          "avg_goals_against": 4.5
+          "avg_goals_for": 1.0,
+          "avg_goals_against": 4.33
         },
-        "surprise_risk": false,
+        "surprise_risk": true,
         "true_home_advantage": "home",
-        "stakes_home": "Lutte pour le maintien (35e place actuelle)",
-        "stakes_away": "Milieu de tableau, enjeu limité (24e place actuelle)"
+        "stakes_home": "Milieu de tableau, enjeu limité (30e place actuelle)",
+        "stakes_away": "Milieu de tableau, enjeu limité (28e place actuelle)"
       }
     },
     {
@@ -1097,86 +873,86 @@
       "awayScore": null,
       "analysis": {
         "home_form": {
-          "points": 6.0,
+          "points": 5.83,
           "goals_for": 10.0,
           "goals_against": 10.0,
           "goals_for_avg": 2.0,
           "goals_against_avg": 2.0,
-          "matches_counted": 5,
+          "matches_counted": 6,
           "results": [
             "D",
+            "V",
+            "V",
             "D",
-            "V",
-            "V",
-            "D"
+            "N"
           ],
-          "last_match_date": "2026-11-24T17:45:00Z",
+          "last_match_date": "2026-12-09T20:00:00Z",
           "last_match_away_win": false,
           "style_tag": "Matchs ouverts, beaucoup de buts des deux côtés"
         },
         "away_form": {
-          "points": 8.0,
-          "goals_for": 7.0,
-          "goals_against": 11.0,
-          "goals_for_avg": 1.4,
-          "goals_against_avg": 2.2,
-          "matches_counted": 5,
+          "points": 7.5,
+          "goals_for": 7.5,
+          "goals_against": 10.85,
+          "goals_for_avg": 1.5,
+          "goals_against_avg": 2.17,
+          "matches_counted": 6,
           "results": [
-            "N",
             "D",
             "N",
             "V",
-            "V"
+            "V",
+            "N"
           ],
-          "last_match_date": "2026-11-25T20:00:00Z",
-          "last_match_away_win": true,
+          "last_match_date": "2026-12-09T20:00:00Z",
+          "last_match_away_win": false,
           "style_tag": "Défense friable, susceptible d'encaisser"
         },
         "head_to_head": {
-          "total_matches": 0,
+          "total_matches": 1,
           "home_wins": 0,
           "away_wins": 0,
           "draws": 0
         },
         "poisson": {
-          "home_win_pct": 66.9,
-          "draw_pct": 15.0,
-          "away_win_pct": 18.1,
-          "over_2_5_pct": 87.5,
-          "btts_pct": 79.4,
-          "lambda_home": 3.25,
-          "lambda_away": 1.75
+          "home_win_pct": 58.7,
+          "draw_pct": 17.3,
+          "away_win_pct": 24.0,
+          "over_2_5_pct": 84.4,
+          "btts_pct": 79.1,
+          "lambda_home": 2.83,
+          "lambda_away": 1.83
         },
         "suggested_pick": "Match équilibré / risque de surprise — aucune tendance statistique fiable",
         "confidence": "Faible",
         "predicted_side": null,
-        "score_diff": 2.2,
-        "rest_days_home": 15,
-        "rest_days_away": 14,
-        "fatigue_home": "fraîche",
-        "fatigue_away": "fraîche",
+        "score_diff": 1.3,
+        "rest_days_home": 0,
+        "rest_days_away": 0,
+        "fatigue_home": "enchaînement serré",
+        "fatigue_away": "enchaînement serré",
         "letdown_home": false,
-        "letdown_away": true,
+        "letdown_away": false,
         "home_venue_record": {
-          "matches_played": 2,
-          "unbeaten_count": 1,
-          "unbeaten_rate": 0.5,
-          "current_unbeaten_streak": 1,
-          "avg_goals_for": 3.5,
-          "avg_goals_against": 3.0
+          "matches_played": 3,
+          "unbeaten_count": 2,
+          "unbeaten_rate": 0.67,
+          "current_unbeaten_streak": 2,
+          "avg_goals_for": 3.0,
+          "avg_goals_against": 2.67
         },
         "away_venue_record": {
-          "matches_played": 2,
-          "unbeaten_count": 1,
-          "unbeaten_rate": 0.5,
-          "current_unbeaten_streak": 1,
-          "avg_goals_for": 0.5,
-          "avg_goals_against": 3.0
+          "matches_played": 3,
+          "unbeaten_count": 2,
+          "unbeaten_rate": 0.67,
+          "current_unbeaten_streak": 2,
+          "avg_goals_for": 1.0,
+          "avg_goals_against": 2.67
         },
-        "surprise_risk": false,
+        "surprise_risk": true,
         "true_home_advantage": "home",
-        "stakes_home": "Milieu de tableau, enjeu limité (26e place actuelle)",
-        "stakes_away": "Milieu de tableau, enjeu limité (18e place actuelle)"
+        "stakes_home": "Milieu de tableau, enjeu limité (22e place actuelle)",
+        "stakes_away": "Milieu de tableau, enjeu limité (17e place actuelle)"
       }
     },
     {
@@ -1200,79 +976,79 @@
           "goals_against_avg": 1.8,
           "matches_counted": 10,
           "results": [
-            "V",
             "N",
             "D",
             "N",
+            "D",
             "D"
           ],
-          "last_match_date": "2026-12-06T16:30:00Z",
+          "last_match_date": "2026-12-09T20:00:00Z",
           "last_match_away_win": false,
           "style_tag": "Défense friable, susceptible d'encaisser"
         },
         "away_form": {
-          "points": 6.5,
+          "points": 7.5,
           "goals_for": 5.5,
-          "goals_against": 6.0,
+          "goals_against": 5.5,
           "goals_for_avg": 1.1,
-          "goals_against_avg": 1.2,
+          "goals_against_avg": 1.1,
           "matches_counted": 10,
           "results": [
-            "V",
             "D",
             "V",
             "D",
-            "N"
+            "N",
+            "V"
           ],
-          "last_match_date": "2026-12-05T16:15:00Z",
-          "last_match_away_win": false,
+          "last_match_date": "2026-12-09T20:00:00Z",
+          "last_match_away_win": true,
           "style_tag": "Profil équilibré"
         },
         "head_to_head": {
-          "total_matches": 0,
+          "total_matches": 1,
           "home_wins": 0,
           "away_wins": 0,
           "draws": 0
         },
         "poisson": {
-          "home_win_pct": 45.1,
-          "draw_pct": 25.7,
-          "away_win_pct": 29.1,
-          "over_2_5_pct": 49.0,
-          "btts_pct": 52.8,
-          "lambda_home": 1.49,
-          "lambda_away": 1.15
+          "home_win_pct": 40.8,
+          "draw_pct": 27.3,
+          "away_win_pct": 31.9,
+          "over_2_5_pct": 43.9,
+          "btts_pct": 49.3,
+          "lambda_home": 1.31,
+          "lambda_away": 1.12
         },
         "suggested_pick": "Match équilibré / risque de surprise — aucune tendance statistique fiable",
         "confidence": "Faible",
         "predicted_side": null,
         "score_diff": -1.2,
-        "rest_days_home": 3,
-        "rest_days_away": 4,
+        "rest_days_home": 0,
+        "rest_days_away": 0,
         "fatigue_home": "enchaînement serré",
-        "fatigue_away": "repos réduit",
+        "fatigue_away": "enchaînement serré",
         "letdown_home": false,
-        "letdown_away": false,
+        "letdown_away": true,
         "home_venue_record": {
-          "matches_played": 7,
-          "unbeaten_count": 5,
-          "unbeaten_rate": 0.71,
-          "current_unbeaten_streak": 2,
-          "avg_goals_for": 1.86,
-          "avg_goals_against": 1.29
-        },
-        "away_venue_record": {
           "matches_played": 8,
           "unbeaten_count": 5,
           "unbeaten_rate": 0.62,
           "current_unbeaten_streak": 0,
-          "avg_goals_for": 1.0,
-          "avg_goals_against": 1.12
+          "avg_goals_for": 1.62,
+          "avg_goals_against": 1.25
         },
-        "surprise_risk": false,
+        "away_venue_record": {
+          "matches_played": 9,
+          "unbeaten_count": 6,
+          "unbeaten_rate": 0.67,
+          "current_unbeaten_streak": 1,
+          "avg_goals_for": 1.0,
+          "avg_goals_against": 1.0
+        },
+        "surprise_risk": true,
         "true_home_advantage": "home",
-        "stakes_home": "Milieu de tableau, enjeu limité (19e place actuelle)",
-        "stakes_away": "Milieu de tableau, enjeu limité (30e place actuelle)"
+        "stakes_home": "Milieu de tableau, enjeu limité (23e place actuelle)",
+        "stakes_away": "Milieu de tableau, enjeu limité (27e place actuelle)"
       }
     },
     {
@@ -1968,13 +1744,13 @@
           "goals_against_avg": 1.8,
           "matches_counted": 10,
           "results": [
-            "V",
             "N",
             "D",
             "N",
+            "D",
             "D"
           ],
-          "last_match_date": "2026-12-06T16:30:00Z",
+          "last_match_date": "2026-12-09T20:00:00Z",
           "last_match_away_win": false,
           "style_tag": "Défense friable, susceptible d'encaisser"
         },
@@ -2003,31 +1779,31 @@
           "draws": 0
         },
         "poisson": {
-          "home_win_pct": 73.9,
-          "draw_pct": 15.7,
-          "away_win_pct": 10.4,
-          "over_2_5_pct": 65.5,
-          "btts_pct": 52.5,
-          "lambda_home": 2.53,
-          "lambda_away": 0.84
+          "home_win_pct": 72.4,
+          "draw_pct": 16.6,
+          "away_win_pct": 11.0,
+          "over_2_5_pct": 62.7,
+          "btts_pct": 51.1,
+          "lambda_home": 2.41,
+          "lambda_away": 0.82
         },
         "suggested_pick": "Double chance : VfB Stuttgart ou nul",
-        "confidence": "Élevée",
+        "confidence": "Moyenne",
         "predicted_side": "home",
-        "score_diff": 6.3,
-        "rest_days_home": 5,
+        "score_diff": 4.0,
+        "rest_days_home": 2,
         "rest_days_away": 7,
-        "fatigue_home": null,
+        "fatigue_home": "enchaînement serré",
         "fatigue_away": "fraîche",
         "letdown_home": false,
         "letdown_away": false,
         "home_venue_record": {
-          "matches_played": 7,
+          "matches_played": 8,
           "unbeaten_count": 5,
-          "unbeaten_rate": 0.71,
-          "current_unbeaten_streak": 2,
-          "avg_goals_for": 1.86,
-          "avg_goals_against": 1.29
+          "unbeaten_rate": 0.62,
+          "current_unbeaten_streak": 0,
+          "avg_goals_for": 1.62,
+          "avg_goals_against": 1.25
         },
         "away_venue_record": {
           "matches_played": 5,
@@ -2037,7 +1813,7 @@
           "avg_goals_for": 0.4,
           "avg_goals_against": 3.2
         },
-        "surprise_risk": false,
+        "surprise_risk": true,
         "true_home_advantage": "home",
         "stakes_home": "Milieu de tableau, enjeu limité (12e place actuelle)",
         "stakes_away": "Lutte pour le maintien (17e place actuelle)"
@@ -2057,22 +1833,22 @@
       "awayScore": null,
       "analysis": {
         "home_form": {
-          "points": 10.5,
-          "goals_for": 6.5,
-          "goals_against": 4.0,
-          "goals_for_avg": 1.3,
-          "goals_against_avg": 0.8,
+          "points": 11.5,
+          "goals_for": 7.5,
+          "goals_against": 4.5,
+          "goals_for_avg": 1.5,
+          "goals_against_avg": 0.9,
           "matches_counted": 10,
           "results": [
             "V",
-            "V",
             "N",
             "D",
+            "V",
             "V"
           ],
-          "last_match_date": "2026-12-06T14:30:00Z",
-          "last_match_away_win": true,
-          "style_tag": "Registre fermé et défensif"
+          "last_match_date": "2026-12-09T20:00:00Z",
+          "last_match_away_win": false,
+          "style_tag": "Profil équilibré"
         },
         "away_form": {
           "points": 6.0,
@@ -2110,18 +1886,18 @@
         "suggested_pick": "Double chance : Borussia Dortmund ou nul",
         "confidence": "Élevée",
         "predicted_side": "home",
-        "score_diff": 6.7,
-        "rest_days_home": 6,
+        "score_diff": 7.3,
+        "rest_days_home": 2,
         "rest_days_away": 7,
-        "fatigue_home": null,
+        "fatigue_home": "enchaînement serré",
         "fatigue_away": "fraîche",
-        "letdown_home": true,
+        "letdown_home": false,
         "letdown_away": false,
         "home_venue_record": {
-          "matches_played": 8,
-          "unbeaten_count": 7,
-          "unbeaten_rate": 0.88,
-          "current_unbeaten_streak": 0,
+          "matches_played": 9,
+          "unbeaten_count": 8,
+          "unbeaten_rate": 0.89,
+          "current_unbeaten_streak": 1,
           "avg_goals_for": 2.0,
           "avg_goals_against": 1.0
         },

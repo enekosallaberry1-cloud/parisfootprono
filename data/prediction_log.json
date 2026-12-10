@@ -6235,5 +6235,27 @@
     "confidence": "Moyenne",
     "status": "pending",
     "final_score": null
+  },
+  "Borussia Dortmund__FC Internazionale Milano__2026-12-09T20:00:00Z": {
+    "competition": "Ligue des Champions",
+    "homeTeam": "Borussia Dortmund",
+    "awayTeam": "FC Internazionale Milano",
+    "kickoff": "2026-12-09T20:00:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : Borussia Dortmund ou nul",
+    "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
+  },
+  "Racing Club de Lens__FK Bodø/Glimt__2026-12-09T20:00:00Z": {
+    "competition": "Ligue des Champions",
+    "homeTeam": "Racing Club de Lens",
+    "awayTeam": "FK Bodø/Glimt",
+    "kickoff": "2026-12-09T20:00:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : Racing Club de Lens ou nul",
+    "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
   }
 }
