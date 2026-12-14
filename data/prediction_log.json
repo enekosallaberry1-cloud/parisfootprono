@@ -6354,8 +6354,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : SS Lazio ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "2-1"
   },
   "Brighton & Hove Albion FC__Everton FC__2026-12-13T14:00:00Z": {
     "competition": "Premier League",
@@ -6365,8 +6365,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : Brighton & Hove Albion FC ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "2-1"
   },
   "FC Internazionale Milano__Torino FC__2026-12-13T14:00:00Z": {
     "competition": "Serie A",
@@ -6376,8 +6376,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : FC Internazionale Milano ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "3-3"
   },
   "FC Lorient__Lille OSC__2026-12-13T14:00:00Z": {
     "competition": "Ligue 1",
@@ -6387,8 +6387,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : FC Lorient ou nul",
     "confidence": "Moyenne",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "2-0"
   },
   "1. FSV Mainz 05__SC Freiburg__2026-12-13T14:30:00Z": {
     "competition": "Bundesliga",
@@ -6398,8 +6398,8 @@
     "predicted_side": "away",
     "pick_label": "Double chance : SC Freiburg ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "1-4"
   },
   "Coventry City FC__Aston Villa FC__2026-12-13T16:30:00Z": {
     "competition": "Premier League",
@@ -6409,8 +6409,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : Coventry City FC ou nul",
     "confidence": "Moyenne",
-    "status": "pending",
-    "final_score": null
+    "status": "incorrect",
+    "final_score": "0-6"
   },
   "Real Sociedad de Fútbol__Getafe CF__2026-12-13T17:30:00Z": {
     "competition": "Liga",
@@ -6420,8 +6420,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : Real Sociedad de Fútbol ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "2-0"
   },
   "SSC Napoli__AC Milan__2026-12-13T19:45:00Z": {
     "competition": "Serie A",
@@ -6431,8 +6431,8 @@
     "predicted_side": "away",
     "pick_label": "Double chance : AC Milan ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "1-1"
   },
   "Olympique Lyonnais__Olympique de Marseille__2026-12-13T19:45:00Z": {
     "competition": "Ligue 1",
@@ -6442,8 +6442,8 @@
     "predicted_side": "away",
     "pick_label": "Double chance : Olympique de Marseille ou nul",
     "confidence": "Moyenne",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "1-2"
   },
   "Real Madrid CF__CA Osasuna__2026-12-13T20:00:00Z": {
     "competition": "Liga",
@@ -6453,8 +6453,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : Real Madrid CF ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "5-0"
   },
   "Juventus FC__AC Monza__2026-12-14T19:45:00Z": {
     "competition": "Serie A",
@@ -6464,6 +6464,116 @@
     "predicted_side": "home",
     "pick_label": "Double chance : Juventus FC ou nul",
     "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "Frosinone Calcio__SS Lazio__2026-12-18T17:30:00Z": {
+    "competition": "Serie A",
+    "homeTeam": "Frosinone Calcio",
+    "awayTeam": "SS Lazio",
+    "kickoff": "2026-12-18T17:30:00Z",
+    "predicted_side": "away",
+    "pick_label": "Double chance : SS Lazio ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "FC Bayern München__SV Werder Bremen__2026-12-18T19:30:00Z": {
+    "competition": "Bundesliga",
+    "homeTeam": "FC Bayern München",
+    "awayTeam": "SV Werder Bremen",
+    "kickoff": "2026-12-18T19:30:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : FC Bayern München ou nul",
+    "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
+  },
+  "US Lecce__FC Internazionale Milano__2026-12-18T19:45:00Z": {
+    "competition": "Serie A",
+    "homeTeam": "US Lecce",
+    "awayTeam": "FC Internazionale Milano",
+    "kickoff": "2026-12-18T19:45:00Z",
+    "predicted_side": "away",
+    "pick_label": "Double chance : FC Internazionale Milano ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "Brentford FC__Newcastle United FC__2026-12-19T12:30:00Z": {
+    "competition": "Premier League",
+    "homeTeam": "Brentford FC",
+    "awayTeam": "Newcastle United FC",
+    "kickoff": "2026-12-19T12:30:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : Brentford FC ou nul",
+    "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
+  },
+  "Sevilla FC__Real Racing Club de Santander__2026-12-19T13:00:00Z": {
+    "competition": "Liga",
+    "homeTeam": "Sevilla FC",
+    "awayTeam": "Real Racing Club de Santander",
+    "kickoff": "2026-12-19T13:00:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : Sevilla FC ou nul",
+    "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
+  },
+  "Bayer 04 Leverkusen__Eintracht Frankfurt__2026-12-19T14:30:00Z": {
+    "competition": "Bundesliga",
+    "homeTeam": "Bayer 04 Leverkusen",
+    "awayTeam": "Eintracht Frankfurt",
+    "kickoff": "2026-12-19T14:30:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : Bayer 04 Leverkusen ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "FC Augsburg__SC Paderborn 07__2026-12-19T14:30:00Z": {
+    "competition": "Bundesliga",
+    "homeTeam": "FC Augsburg",
+    "awayTeam": "SC Paderborn 07",
+    "kickoff": "2026-12-19T14:30:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : FC Augsburg ou nul",
+    "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
+  },
+  "Leeds United FC__Fulham FC__2026-12-19T15:00:00Z": {
+    "competition": "Premier League",
+    "homeTeam": "Leeds United FC",
+    "awayTeam": "Fulham FC",
+    "kickoff": "2026-12-19T15:00:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : Leeds United FC ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "AFC Bournemouth__Coventry City FC__2026-12-19T15:00:00Z": {
+    "competition": "Premier League",
+    "homeTeam": "AFC Bournemouth",
+    "awayTeam": "Coventry City FC",
+    "kickoff": "2026-12-19T15:00:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : AFC Bournemouth ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "AC Milan__Como 1907__2026-12-19T17:00:00Z": {
+    "competition": "Serie A",
+    "homeTeam": "AC Milan",
+    "awayTeam": "Como 1907",
+    "kickoff": "2026-12-19T17:00:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : AC Milan ou nul",
+    "confidence": "Moyenne",
     "status": "pending",
     "final_score": null
   }
