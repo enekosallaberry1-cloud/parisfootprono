@@ -6576,5 +6576,49 @@
     "confidence": "Moyenne",
     "status": "pending",
     "final_score": null
+  },
+  "Atalanta BC__Genoa CFC__2026-12-14T17:30:00Z": {
+    "competition": "Serie A",
+    "homeTeam": "Atalanta BC",
+    "awayTeam": "Genoa CFC",
+    "kickoff": "2026-12-14T17:30:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : Atalanta BC ou nul",
+    "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
+  },
+  "Hull City AFC__Tottenham Hotspur FC__2026-12-14T20:00:00Z": {
+    "competition": "Premier League",
+    "homeTeam": "Hull City AFC",
+    "awayTeam": "Tottenham Hotspur FC",
+    "kickoff": "2026-12-14T20:00:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : Hull City AFC ou nul",
+    "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
+  },
+  "RCD Espanyol de Barcelona__RC Celta de Vigo__2026-12-14T20:00:00Z": {
+    "competition": "Liga",
+    "homeTeam": "RCD Espanyol de Barcelona",
+    "awayTeam": "RC Celta de Vigo",
+    "kickoff": "2026-12-14T20:00:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : RCD Espanyol de Barcelona ou nul",
+    "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
+  },
+  "Valencia CF__RCD Espanyol de Barcelona__2026-12-19T15:15:00Z": {
+    "competition": "Liga",
+    "homeTeam": "Valencia CF",
+    "awayTeam": "RCD Espanyol de Barcelona",
+    "kickoff": "2026-12-19T15:15:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : Valencia CF ou nul",
+    "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
   }
 }
