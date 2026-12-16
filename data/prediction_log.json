@@ -6464,8 +6464,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : Juventus FC ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "incorrect",
+    "final_score": "1-2"
   },
   "Frosinone Calcio__SS Lazio__2026-12-18T17:30:00Z": {
     "competition": "Serie A",
@@ -6585,8 +6585,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : Atalanta BC ou nul",
     "confidence": "Moyenne",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "3-0"
   },
   "Hull City AFC__Tottenham Hotspur FC__2026-12-14T20:00:00Z": {
     "competition": "Premier League",
@@ -6596,8 +6596,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : Hull City AFC ou nul",
     "confidence": "Moyenne",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "2-0"
   },
   "RCD Espanyol de Barcelona__RC Celta de Vigo__2026-12-14T20:00:00Z": {
     "competition": "Liga",
@@ -6607,8 +6607,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : RCD Espanyol de Barcelona ou nul",
     "confidence": "Moyenne",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "1-1"
   },
   "Valencia CF__RCD Espanyol de Barcelona__2026-12-19T15:15:00Z": {
     "competition": "Liga",
@@ -6618,6 +6618,39 @@
     "predicted_side": "home",
     "pick_label": "Double chance : Valencia CF ou nul",
     "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
+  },
+  "CA Osasuna__Villarreal CF__2026-12-19T17:30:00Z": {
+    "competition": "Liga",
+    "homeTeam": "CA Osasuna",
+    "awayTeam": "Villarreal CF",
+    "kickoff": "2026-12-19T17:30:00Z",
+    "predicted_side": "away",
+    "pick_label": "Double chance : Villarreal CF ou nul",
+    "confidence": "Moyenne",
+    "status": "pending",
+    "final_score": null
+  },
+  "AS Roma__Juventus FC__2026-12-19T19:45:00Z": {
+    "competition": "Serie A",
+    "homeTeam": "AS Roma",
+    "awayTeam": "Juventus FC",
+    "kickoff": "2026-12-19T19:45:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : AS Roma ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "FC Barcelona__Real Sociedad de Fútbol__2026-12-19T20:00:00Z": {
+    "competition": "Liga",
+    "homeTeam": "FC Barcelona",
+    "awayTeam": "Real Sociedad de Fútbol",
+    "kickoff": "2026-12-19T20:00:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : FC Barcelona ou nul",
+    "confidence": "Élevée",
     "status": "pending",
     "final_score": null
   }
