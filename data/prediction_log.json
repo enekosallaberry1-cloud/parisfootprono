@@ -6475,8 +6475,8 @@
     "predicted_side": "away",
     "pick_label": "Double chance : SS Lazio ou nul",
     "confidence": "Élevée",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "2-6"
   },
   "FC Bayern München__SV Werder Bremen__2026-12-18T19:30:00Z": {
     "competition": "Bundesliga",
@@ -6486,8 +6486,8 @@
     "predicted_side": "home",
     "pick_label": "Double chance : FC Bayern München ou nul",
     "confidence": "Moyenne",
-    "status": "pending",
-    "final_score": null
+    "status": "correct",
+    "final_score": "2-0"
   },
   "US Lecce__FC Internazionale Milano__2026-12-18T19:45:00Z": {
     "competition": "Serie A",
@@ -6650,6 +6650,39 @@
     "kickoff": "2026-12-19T20:00:00Z",
     "predicted_side": "home",
     "pick_label": "Double chance : FC Barcelona ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "ACF Fiorentina__Bologna FC 1909__2026-12-20T11:30:00Z": {
+    "competition": "Serie A",
+    "homeTeam": "ACF Fiorentina",
+    "awayTeam": "Bologna FC 1909",
+    "kickoff": "2026-12-20T11:30:00Z",
+    "predicted_side": "away",
+    "pick_label": "Double chance : Bologna FC 1909 ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "Rayo Vallecano de Madrid__Málaga CF__2026-12-20T13:00:00Z": {
+    "competition": "Liga",
+    "homeTeam": "Rayo Vallecano de Madrid",
+    "awayTeam": "Málaga CF",
+    "kickoff": "2026-12-20T13:00:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : Rayo Vallecano de Madrid ou nul",
+    "confidence": "Élevée",
+    "status": "pending",
+    "final_score": null
+  },
+  "Brighton & Hove Albion FC__Ipswich Town FC__2026-12-20T14:00:00Z": {
+    "competition": "Premier League",
+    "homeTeam": "Brighton & Hove Albion FC",
+    "awayTeam": "Ipswich Town FC",
+    "kickoff": "2026-12-20T14:00:00Z",
+    "predicted_side": "home",
+    "pick_label": "Double chance : Brighton & Hove Albion FC ou nul",
     "confidence": "Élevée",
     "status": "pending",
     "final_score": null
